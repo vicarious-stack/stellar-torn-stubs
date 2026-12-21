@@ -156,3 +156,10 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 - [ ] Step 3 — convergence
 - [ ] Step 3.5 — framing
 - [ ] Step 4 — handoff
+
+## Step 0 Decisions (continued)
+
+- Question: Does a real Step 0 demonstration require using public accounts or writing to Stellar here? → No. Campaign contract fields 2/5/12 and §14 fallback authorize only a bounded, actual SDK-backed local workflow on fixture inputs; no public eligibility or on-chain proof. This changes execution scope, not the evidence bar or declared rules.
+- Question: Should a canonical transport that incidentally contains the prior-art files be the ordinary input for the independent lenses? → Restrict physically to target tracks, seed inputs, and role envelope; preserve initial issued packets so verification sees the real earlier boundary. Source: idea-forge-diverge.md “Give it only” plus §6 packet requirement; sealed evidence-only bundle already required for blind judges. Restart affected lenses in fresh roles, rather than assert physical blinding for their richer original packet.
+- ADAPTER-GAP: exact §16 header and AUTOPILOT wrapper travel as a sealed prompt document in dispatch, with a role-limited task afterward. Fresh subagent bootstrap points to its exact digest. Blinded roles receive a real minimal Git bundle with only allowed task data; unrevealed canonical state still stays in the verified project bundle. This keeps the kit's permitted inputs physically distinct on the shared cloud.
+- Tiers: every worker explicitly requested gpt-6.2-astra/xhigh. Requested entries distinguish accepted dispatch syntax from runtime model/effort, which remains unverified.
