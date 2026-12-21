@@ -177,3 +177,8 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 
 - [x] Step 2: physically scoped three sealed source lenses, 33 initial rows, 22 genuine mechanisms after dedupe; C lost the most (five) and supplied ten independent supplemental rows. Final 43 source → 32 distinct originals, 24 low (75%), two high originals rewritten once and retained (Double Bill/Second Credit and Parcel Gauge/Shipwright). Full unranked 34-row master archived separately.
 - [x] Step 3.1: USD0 private real SDK feasibility gate before scoring: 32 admitted, two originals excluded for exact portfolio mechanism duplication. No network-write claim or mock substituted for a chain-dependent idea. Judges receive only the shuffled neutral cards, published criteria, track text and frozen four-axis rubric, not exclusions or lens map.
+
+### Step 3.2 blind receipts
+
+- Two genuinely independent initial scorecards applied via Git to their own four-input blackbox bundles; exact 32 ID membership, 128 axes each, reasons and 10 original pairs per role. Model/effort pin requested, effective unknown. Patch SHA256  bc71bb4d6520583d51108d4c27a24d9b11935dc94b1a6de5c58b1afa56c52281 and 45a80b2634c202fc9baf4622f7aa753444567d95a3dc90e89e67929755963e3d.
+- There were zero ≥2-point disagreements across the actual 128 axis comparisons. Applied arithmetic means; no reconciliation condition met (ideation-rubric.md Step B). Each judge next gets only its own evidence and the ten consensus top-five pairs. No inter-judge cross-observation.
