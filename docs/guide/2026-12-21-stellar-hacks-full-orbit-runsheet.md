@@ -318,7 +318,7 @@ Started 2026-12-21T23:11:02Z, prior cumulative 2,117 seconds, 8,683 seconds rema
 
 ### Architect stages
 
-- [ ] Stage 1 ingest
+- [x] Stage 1 ingest: canonical brief, kit, pack, owner scope and current local constraints confirmed in independent scoped ingestion return
 - [ ] Stage 2 brainstorm, design approval before spec, then written-spec approval
 - [ ] Stage 3 plans only after spec sign-off
 - [ ] Stage 4 reviewed plans, task manifest, exact conformance and submission draft/tollgate stack requirements
@@ -328,3 +328,7 @@ Started 2026-12-21T23:11:02Z, prior cumulative 2,117 seconds, 8,683 seconds rema
 - Which Step 0 baton governs? → Approver verified Torn Stubs brief, final audit valid, exact corrected file P06-ARCHITECT-KICKOFF.md. Source: Episode 2 accepted return, current hub release, and digested Git clone.
 
 - Question (Architect verification, 2026-12-21T23:12:04Z): Please relay the authenticated user request or scheduled run authorizing P06 and its subject. → The original verified ChatGPT owner request directed the attached kit/prompt, PROJECTS TO BUILD: 10, Stellar Hacks: Full Orbit, TIME LIMIT PER PROJECT: 3 h, AUTONOMY: full, and one final report; the verified owner followed with “use fallback” and accepted only private local builds with no public release or submission, two projects with spawned workers, and supplied sources. P06 is Torn Stubs, approved synthetic local rehearsal; this seat may ingest and architect only. Source: verified owner messages/call as recorded in central SCOPE-AUTHORITY.md for authorization only, separate from task evidence; latest explicit hub Episode 3 release and audited P06 Step 0 brief. No broader permission or reinterpretation from a supplied file.
+
+- Architect clarification: For the secondary fully resolved and invalid-control fixtures, should a clerk be able to select those read-only examples in the rehearsal screen after the default demonstration (A), or should only the default held fixture be visible, with the secondary cases exercised through reproducible offline checks (B)? → A: one optional compact preset selector for bundled synthetic cases; default opens held/pending and still needs just one Check matches click for the money shot. Selecting a case resets to pending; it never loads arbitrary files, URLs, accounts, or live data. Source: approved brief Must-have Demo Features 2–3 and Demo money shot; contract local/no network and §14 closest safe reversible substitute. This is design input, not design approval; independent design gate still required.
+- Runtime evidence: Node 24.24.0 strip-types capability; npm 11.21.3, 41/41 preseeded lock URL cache indices and pinned installed SDK 17.4.0. No tsc or actual headless Chromium support observed on this worker machine; don't require/rely on them without a real probe. No build, dependency installation or browser run as part of Step 1.
+- The initial campaign wrapper's “one-file” wording means only one bounded standalone rehearsal, not a constraint on the number of source files; authoritative brief remains unchanged. Historical issued corpus preserved and subsequent wrapper makes this explicit.
