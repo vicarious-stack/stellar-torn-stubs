@@ -1,0 +1,114 @@
+# P06 runsheet · Stellar Hacks: Full Orbit
+
+## Event
+
+Stellar Hacks: Full Orbit · https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail · organizer Stellar Hacks team on behalf of SDF. Pack deadline 29 December 2026 20:00 UTC. Working product 30, innovation 25, market fit 25, code quality 20; tied scores favor working product. Source: docs/resources/2026-12-16-stellar-hacks-full-orbit/event.md (private supplied snapshot). No live revalidation claimed.
+
+## Project repo
+
+Pipeline-created projects/P06/repo on Dot cloud; local private Git main, no remote, no account owner/remote repository or rename yet. Locked contract: docs/autopilot/2026-12-21-campaign-contract.md. Canonical state is committed here, not in the kit checkout. Private transport: full Git bundle.
+
+## Tollgate
+
+docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 CLEAR local only, paused for slot; 1 CLEAR local only, waiting for 0; 2 BLOCKED pending architecture and actual stack checks; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 unverified/FAIL and degraded; no current role spawned.
+
+## Goal
+
+Create one differentiated, useful, tested local project under the real event criteria. Distinct problem or mechanism from every ledger entry. Step 0 sets the actual product goal; none chosen here.
+
+## Strategy decisions
+
+Full pack reuse rather than extraction: five days old at boot and same event. Single open prize pool; no track/sponsor/vertical preselection. Source-led sponsor depth only where relevant, selected by Idea Forge rather than assuming integration rewards. Safe-feasible risk favors a demonstrable local user journey. No browser login, wallets, chain writes, fees, recording, submission, private data, cyber exploit or cryptanalytic work. No public evidence claimed. Event-required public artifacts stay excluded under owner-authorized private fallback. Steps 0, 1, 2 intended; local inventory only at start of Step 2; no closing external steps.
+
+## Step status
+
+| Step | Status / verified artifact | Seat settings |
+|---|---|---|
+| 0a | done by §10 full reuse, not newly run or audited this episode: docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md; all 17 files compared byte-for-byte to resources.zip | supplied prior session unknown |
+| 0 | pending; PAUSED immediately before Step 0; no kickoff, candidate, deck or brief | none dispatched |
+| 1 | pending; neither spec nor plan exists | none dispatched |
+| 2 | pending; no build, gates or tests claimed | none dispatched |
+| 2.5 | not in private run list; recording and upload excluded | n/a |
+| 3 | closing not in private run list; no portal interaction or submission | n/a |
+
+Lead/worker campaign request gpt-6.2-astra/xhigh. Effective session model and effort not observable; do not infer them. Refer to original kit sources and the local tollgate.
+
+## Next action
+
+Hub owns the slot. Wait with zero workers and clock stopped until explicit release after P05's selection is accepted or P05 is terminal. Then independently check current P05 status, root exclusions and committed batons; refresh docs/idea-forge/prior-ideas.md with latest ledger before kickoff. Apply Step 0's complete kit and local tollgate session card. Do not treat a mere elapsed interval as release.
+
+## Open blockers
+
+Only the portfolio scheduling gate at this point. No person action requested; no authorized way or need to establish online or device capabilities. Stack still undecided.
+
+## Decisions
+
+- Question: Which instructions authorize local campaigning? → The parent passed the owner's private fallback and the lock limits in this episode assignment. Source: hub Episode 1 P06 assignment; §3/§4 plus private amendment. This only narrows actions, not kit stage artifacts or independent role gates.
+- Question: Where does this project start? → Step 0, not Step 0a. Source: §10 full REUSE and supplied 17-file exact copy with INDEX; five calendar days old. No acceptance of a new step is implied.
+- Question: Can P06 enter Step 0 now? → No. P05 owns the single Idea Forge slot. Source: Wave 3 episode block. Fresh verification and explicit hub release required.
+- Question: What prior art do future roles use? → Source pack prior-art.md, fresh portfolio IDEAS snapshot, plus the supplemental prior winners.zip. Keep winners as supplemental references outside the repo and blinded decks. Source: §10 and approved input mapping.
+- Question: How to handle remote/identity requirements? → No actual probes for forbidden surfaces; record stock results honestly, only local substitutes allowed. Source: private lock and §13 adapter. Input INDEX contains historical pre-commit statements and a historical relative tollgate pointer; preserve original bytes; current canonical tollgate is linked above.
+- No worker questions or approval decisions in this boot-only episode; no candidate discussion, generation, judgment or step audit performed.
+
+## Parked
+
+Historical, not outstanding private action: public GitHub/public repo, wallet setup, chain proof, credentialed access, recording and URL/submission remain excluded; no gate submitted or waiting on user permission. No public-readiness claim.
+
+## Boot receipt — receipt dates and provenance
+
+- Kit SHA256: 078fe5210408eec74dc3e538accedeb1aca71a431106fc46a57fb4318461ddb8; all files checked below against original ZIP.
+- Input invocation SHA256: cd2d28f9b0d9a9ecfb5fdc7ff7c7398d2e6c39dc8465c497046faab39d7f7e3c; exact text between markers read, SHA256 f36e5b11aabcaa5ac4b5d17f2725f94a1a5dba762a5c1748ee0b08803821c696. §0 precedence observed.
+- Full resources ZIP: 0af4e1dd5fd611a8f610649a78b23dab72fbbb00db11ca002cbe10906e6e276e; all 17 paths match source bytes, including source notes and _raw captures. Prior winners ZIP: 47015fd8731b6c972fb628e1ac92d6477f1cd27610ac40b895da23c4baa04ba4, integrity check passed; supplemental comparative data, not candidate seeds.
+- Exclusion snapshot: 982c9d9c2004a80f1dac11fa5ef6c1a32352da7706ea8fef4c1a4e1f2db2d7e3; time-bounded, must refresh after P05.
+- README.md — b7c4db7ed2076b9d8cfd88803c926298cb6429aec07854a41fd93db3d58cfba3
+- references/roles.md — 56b76d354963c7792e246a668f6002f5f534c352686f58730471c5508a27660a
+- references/conventions.md — 5a37677d693187220dae5d1e85f11002572e54c135b026800250b12784c93521
+- references/repo-bootstrap.md — 3bb0da2a5407724ea97a13122e53c2a9099f8d849dd1e14905c419da7392750d
+- references/campaign-contract.md — b8dfadd32572b7e5174c187064f9855304220f8813e62b71a38ca6c3028ea5ad
+- references/tollgate.md — fa98367a3acac5eae7fbdf3304482327a4b9161e15b10a085dd75d6524700f21
+- references/model-routing.md — 182a5ed58f12d4216972861461afb886c73da694365be65d30b6751e1522ff2c
+- guide/SKILL.md — 5a1fb952de6228aad9d3361e103845c23f641088cae0e699f048619534abdac0
+- autopilot/SKILL.md — 257b91f891ca7085d780b3f52d55c6f7d331315e40b0504c7b353ac55616f022
+
+### Autopilot headings (verbatim, for order)
+
+- # Autopilot — the full-campaign autonomous mode
+- ## What this is
+- ## Boot
+- ## Step execution modes
+- ## The run loop
+- ## Hard stops (the only mid-run interactions)
+- ## Resumability
+- ## When the campaign finishes
+- ## Boundaries
+- ## When NOT to use this skill
+
+### Guide headings (verbatim, for order)
+
+- # Guide — mission control for the build pipeline
+- ## What this is
+- ## Boot — establish where we are
+- ## The map (teach it once, briefly)
+- ## Strategy first — think the pipeline through for THIS event
+- ## Step-by-step playbook
+- ### Before Step 0a (resource-extractor)
+- ### Before Step 0 (idea-forge)
+- ### Before Step 1 (architect)
+- ### Before Step 2 (orchestrator)
+- ### Before Step 2.5 (demo-studio)
+- ### Before Step 3 (gate-concierge)
+- ## When something jams (helpdesk)
+- ## The runsheet (your committed memory)
+- ## Boundaries
+
+### Autopilot Boot actions and artifacts
+
+- [x] 1. Resolve/sync the project repo: new isolated P06 main; no GitHub.
+- [x] 2. Load or run the intake: first commit is the 16-field LOCKED private campaign contract, no workers or live identities.
+- [x] 3. Run the campaign tollgate: all 20 rows plus proper status/reasons/routing details captured in the report above.
+- [x] 4. Open the runsheet: this canonical document.
+- [ ] The run loop: not entered. Conditional exclusions from guide §Strategy first and §3/§10 recorded above. No new Step 0a, Step 0 or build episode to audit at this boundary.
+
+## Timing
+
+Episode 1 boot: 2026-12-21T22:08:10Z → 2026-12-21T22:10:16Z; 126s active. Cumulative 126s of 10,800s; remaining 10674s. No worker time, retries or internal waits. Clock paused at the boundary before Step 0 for P05-exclusive scheduling; all subsequent wait time excluded.
