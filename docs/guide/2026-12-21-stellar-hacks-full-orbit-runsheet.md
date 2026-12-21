@@ -10,7 +10,7 @@ Pipeline-created projects/P06/repo on Dot cloud; local private Git main, no remo
 
 ## Tollgate
 
-docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete, independently approved and audit PASS (local only); 1 accepted and audited local only; 2 ready for explicit hub release, fresh session tollgate, and inventory-only preflight; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
+docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete, independently approved and audit PASS (local only); 1 accepted and audited local only; 2 actual six-task local build and clean verification complete; final independent conformance pending; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
 
 ## Goal
 
@@ -27,7 +27,7 @@ Full pack reuse rather than extraction: five days old at boot and same event. Si
 | 0a | done by §10 full reuse, not newly run or audited this episode: docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md; all 17 files compared byte-for-byte to resources.zip | supplied prior session unknown |
 | 0 | done: docs/idea-forge/2026-12-21-torn-stubs-brief.md; independent approval and audit PASS; verified local bundle and exact kickoff | pinned request gpt-6.2-astra/xhigh; effective unobservable |
 | 1 | done: approved spec/plan, exact six-task manifest projection, stack report/private draft, independent conformance PASS | requested gpt-6.2-astra/xhigh; effective not attested |
-| 2 | pending; no build, gates or tests claimed | none dispatched |
+| 2 | six private scoped tasks accepted; full clean 14/14, actual entrypoint and private archive verified; independent conformance pending | requested gpt-6.2-astra/xhigh, effective unknown |
 | 2.5 | not in private run list; recording and upload excluded | n/a |
 | 3 | closing not in private run list; no portal interaction or submission | n/a |
 
@@ -35,11 +35,11 @@ Lead/worker campaign request gpt-6.2-astra/xhigh. Effective session model and ef
 
 ## Next action
 
-Step 0 finished. Current Episode 3 has accepted design, separately approved spec, reviewed plan and structural Stage 4 handoff. Independent Step 1 audit passed. Await explicit hub Step 2 release, then private inventory-only preflight, current stack/tollgate rows and prospective TDD only after those pass. No Step 2 action started.
+Step 0 finished. Current Episode 3 has accepted design, separately approved spec, reviewed plan and structural Stage 4 handoff. Episode 4 was explicitly released. Local Step 2 work and clean replay complete; awaiting independent implementation conformance audit before handing the private bundle and portable archive to the hub. No later outward step.
 
 ## Open blockers
 
-No person action requested or outward capability needed. Step 0 conformance is accepted. Step 1 conformance is accepted; Step 2 has not been released.
+No person action requested or outward capability needed. Step 0 conformance is accepted. Step 1 conformance accepted and Step 2 released/completed locally. Only the fresh build conformance audit remains, no owner action.
 
 ## Decisions
 
@@ -452,7 +452,7 @@ Active start 2026-12-21T23:40:16Z; prior cumulative 3,789 seconds; 7,011 seconds
 
 - Concierge inventory prerequisite completed before build: verified one-file ledger docs/gates/2026-12-21-gate-ledger.md; six local manifest tasks no declared gates, 12 implicit inventory rows declined or blocked, zero granted access or external calls, Stage 4 of concierge not run. Patch SHA256 4a9126f0497b92ffcfba76c4361c26f928d7280df22316af8049744210936a54.
 - I’m using the orchestrator skill to build this plan: dispatch a subagent per task, prove each gate, and commit. Current Step 2 boot PASS: all 7 stack rows and matrix row 9; 41 actual compressed tarball bytes verified against sealed lock; exact six-task grammar/DAG reconstructed. Package install, application tests and available browser are not implied by boot. Exact raw stack stdout SHA256 f8dec3ddac12384fe3a7e79b871e4dcb86456415632337b9126dc8c96dd6edf5. Row 18 degraded, no effective setting attestation. No external gates.
-- Executor Git adapter: retain exact §16 transport header and the exact §3 task block. The isolated executor never runs Git state operations or plan commit; it returns the complete raw read-only diff and actual wire outcome, and the lead packages byte-identical scoped diff into a local format-patch, replays RED on lead-owned clean dependency-ready base plus authored tests and GREEN on replayed candidate, then applies/commits canonically. This honors the exact executor Git ban and required transport without falsely assigning the commit or proof to the worker (executor skill environment; doctrine §§6,13,16).
+- ADAPTER-GAP, executor Git transport: retain exact §16 transport header and the exact §3 task block. The isolated executor never runs Git state operations or plan commit; it returns the complete raw read-only diff and actual wire outcome, and the lead packages byte-identical scoped diff into a local format-patch, replays RED on lead-owned clean dependency-ready base plus authored tests and GREEN on replayed candidate, then applies/commits canonically. This honors the exact executor Git ban and required transport without falsely assigning the commit or proof to the worker (executor skill environment; doctrine §§6,13,16).
 
 ### Step 2 torn-stubs:1 — exact scoped acceptance
 
@@ -520,3 +520,60 @@ FILES: README.md
 GATE: PASS
 ```
 Independently recreated RED from accepted dependency base with prospective test files only (SHA256 4f8e9e45f8a9e1843b81eaf3bdf52a6b778d415d23bf985774a9d34a43f69bd5), then actual exact GREEN (SHA256 c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431) from scoped worker payload on the clean current acceptance candidate. Correct expected RED cause and planned passing count/return code, approved content and same byte hashes on canonical staged commit; lead-owned format-patch SHA256 28b4c58da6cdc979872e2adbd5059449a471f23c3d2b452c1e48769df8101e7d, complete acceptance bundle SHA256 f2e81af3750e0e0344f44d45309ce187612d84d301896395c2f4c9789f44ce44. Exact Files scope: README.md. Full receipt step2/proof/task6/receipt.json. No output claimed beyond actual gates.
+
+### Step 2 independent lead final run
+
+All six task subjects are present as real scoped commits and acceptance receipts. Preserve the exact immutable accepted Step 1 spec, plan and initial pending manifest; per-task done state is carried by scoped actual commits and the durable task receipt journal/guide, not a silent rewrite of the plan projection. No gate status is inferred from the frozen pending declarations. No product tests are inferred from the valid TDD REDs. The only two authority clarifications were requested scope before concierge inventory and actual Task 3 owner authority; both actual Q→A→source appear above. No guessed/invented approval messages.
+
+- Clean complete clone and actual fresh offline installation (41 packages via sealed cache) then actual Node full suite 14/14, 0 failures. Scoped README literal R1 v1 and event How to run gate passed independently, separate. No extra typechecker/Chromium/browser/visual verification claims.
+- Actual project entrypoint produces identical standalone HTML bytes on repeated build. Executing the exact emitted script and inert payload in an independent offline Node DOM/event harness from the ordinary build, Held begins with 3 Pending. One actual Check handler yields A/Seat 01 invariant, B/C held, both complete assignments with B↔C seats. Fully resolved resets then yields all 3 unique; Invalid resets then holds all as pair mismatch, no payments/clearance/highlights/alternatives; return to Held resets all. This is genuine generated entrypoint via Node, not actual browser rendering, accessibility, or physical entry.
+- Genuine independent installed SDK check: trusted result and byte-distinct twin independently decode to ordinary txSuccess with the same three positional paymentSuccess arms. Changing the result only fails registered exact-pair verification specifically, not a generic decode or wrong-count rejection. No real ledger, payment or signing.
+- Verified exact portable ZIP by clean extraction, embedded SHA checks, actual delivered HTML controls all repeated, no package install needed to open HTML. Archive successfully reproduced byte-for-byte from two clean product clone runs; SHA256 8117a0f1d35bc8c094352b34d41e9bab9873e5973397800253dd66b1035; HTML SHA256 814f5b3ff152733a4d85696e89de5a249b452d434e89ad41e952005e947d2fa2. Private four-member archive only, with readme and offline-start instructions; source delivered separately as verified full local Git bundle.
+- First system capture attempt finished the individual logged checks but the external tee log file opened before its directory existed and caused wrapper exit 1. Preserved the actual earlier individual logs and missing-directory evidence; precreated the authorized directory, then repeated the entire check from a new clean clone with no code, tests, gate, expected output or artifact changes. Resulting full wrapper exit 0 and identical portable archive. This procedural capture repair was not a task RED/GREEN failure or a replan.
+
+### All nine orchestrator dispositions (headings copied verbatim)
+
+- [x] ## What this is
+  - APPLIED: native private build orchestrated here; isolated executors made each scoped product change and lead only verified/handoff. Actual exact Step 2 issuance and adopted no external kernel.
+- [x] ## Boot (before any task)
+  - PASS: exact approved architecture, inventory-only ledger then fresh selected local rows/actual cache bytes, DAG and documented unobservable route pin.
+- [x] ## The build loop
+  - PASS: all six effective ready selections, content-based human gate check each (zero), exact task wire/physical kit, actual true worker + independent RED/GREEN, inspected only-declared diffs, exact canonical commit and bundle per task.
+- [x] ## When a task fails (you are the mastermind now)
+  - CONDITIONAL NOT TRIGGERED for product tasks: all REDs are the intended REDs and all real GREENs passed. Authority clarification before Task 3 was not a product gate failure. One final outer tee capture repair above, repeated entire clean proof without code/gate changes.
+- [x] ## Mid-build regeneration
+  - CONDITIONAL NOT TRIGGERED: no changed plan/spec or manifest projection, no task plan bug; earlier Step 1 corrections were before build.
+- [x] ## When the build is green (the hand-off you owe the user)
+  - PASS locally pending independent conformance: fresh-clone 14/14, separately verified direct same-shape SDK pair, faithful generated HTML click harness, portable private extract and byte-identical repeat. No public-facing tail consent; deliver only to hub via private artifacts.
+- [x] ## Parallelism (optional)
+  - APPLIED only Task 1 and Task 2, disjoint root files, same frozen dispatch base, isolated clones, canonically gated and committed in plan order. All remaining tasks had one ready, ran serially.
+- [x] ## What you do NOT need in this mode
+  - OUT: no external kernel, extra accounts, provider pinning, Claude variants or public integrations. Local Codex adapter safe.
+- [x] ## Boundaries
+  - APPLIED: role kits physically scoped, read-only worker Git with lead-created transport, no credentials/wallet/real payment or admission, network actions, real user data, deployment, personal device, source publication, recording or submission. No role or proof routing attestation invented.
+
+### Episode 4 timing, pre-audit
+
+Started 2026-12-21T23:40:16Z UTC after 3,789s prior active. Internal serial role/audit waits charged. UTC entries below are observed handoff/receipt recordings; no fabricated per-worker internal start. Actual close/end written only after independent verdict.
+
+- 2026-12-21T23:41:32Z — inventory, issued, f29670d5265b30c2313a2750fcd605ff7ff716415d45128ed41a2c558976a750.
+- 2026-12-21T23:43:02Z — inventory, returned inventory only, 4a9126f0497b92ffcfba76c4361c26f928d7280df22316af8049744210936a54.
+- 2026-12-21T23:43:45Z — torn-stubs:1, dispatched, b113063e93ec41e5b1e8ad1368666201e38a246585f65ac3bb5cf4e55139e6f1.
+- 2026-12-21T23:43:45Z — torn-stubs:2, dispatched, b8ee7684a39b33f56b22d595328a34043f6e469002f9d9ff14262edf8d8318d7.
+- 2026-12-21T23:43:54Z — torn-stubs:2, worker returned DONE, f2c89552abb3729bcef559a7e1f032bde562a1d30de37cd997ed4a001bfac915.
+- 2026-12-21T23:44:00Z — torn-stubs:1, worker returned DONE, d09a57e28a410f348945292b2c17a6a92607038d6fd9aa3ca5b42bea523575b7.
+- 2026-12-21T23:44:09Z — torn-stubs:1, lead accepted scoped RED/GREEN, b5030f4a5107df1ac04507ddb6eb85aee564567c.
+- 2026-12-21T23:44:10Z — torn-stubs:2, lead accepted scoped RED/GREEN, 596a1f4ae344bef7b6e81defd976892933b60a40.
+- 2026-12-21T23:44:55Z — torn-stubs:3, dispatched, ca88eccb9a9d58c043829a4e6c94d25a813fe27ca0059f05883d0a501b14e5b3.
+- 2026-12-21T23:45:05Z — torn-stubs:3, authority answer committed, 920e6431d3bf6afd2afa25401c9ae59ad5f59edf.
+- 2026-12-21T23:46:23Z — torn-stubs:3, worker returned DONE, f6b67d0a9b47977885d642ff6dc4b23dba2389cb5aa09ff1814dc050bc46f558.
+- 2026-12-21T23:46:38Z — torn-stubs:3, lead accepted scoped RED/GREEN, 8c2355a10d8b24ea7c199dcc1ea97d5a9844d747.
+- 2026-12-21T23:47:14Z — torn-stubs:4, dispatched, 5f66933935d5eff9f78585d6a0e77086a15a320eeed13a367198bec942bd8c5b.
+- 2026-12-21T23:47:41Z — torn-stubs:4, worker returned DONE, 383e9d4a4071282c5d4c9f4ad5feda1181d47c69864aac3fdaef05a42cf48a18.
+- 2026-12-21T23:48:00Z — torn-stubs:4, lead accepted scoped RED/GREEN, e8e83649137849f546e7a877a6fcb06392010633.
+- 2026-12-21T23:48:17Z — torn-stubs:5, dispatched, ac4a4e58b1834c002b2701ec7941248797bf4ce1577bc39dc8a4948029d3488f.
+- 2026-12-21T23:48:58Z — torn-stubs:5, worker returned DONE, a9a13848ec4ab11cc3c43fd57006ff4b96175fafc0fe961d7c6dfe2d71f8f935.
+- 2026-12-21T23:49:14Z — torn-stubs:5, lead accepted scoped RED/GREEN, 60998f65286c414fb611176722166e14d29e5f88.
+- 2026-12-21T23:49:36Z — torn-stubs:6, dispatched, 696a9807bf7c7ee15632ac914f7dd08d55c0ea65fce02138cb9ed9b1ccd1ea87.
+- 2026-12-21T23:50:10Z — torn-stubs:6, worker returned DONE, f381fa54b01f3ede56eee435c09cf0bdfeba3239a11af5f41e1a6178f7b32d6b.
+- 2026-12-21T23:50:11Z — torn-stubs:6, lead accepted scoped RED/GREEN, f8b92eb2af58cca85aa524226ad26d51b8f61eed.
