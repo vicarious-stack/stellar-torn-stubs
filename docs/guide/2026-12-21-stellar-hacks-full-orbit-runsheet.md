@@ -10,7 +10,7 @@ Pipeline-created projects/P06/repo on Dot cloud; local private Git main, no remo
 
 ## Tollgate
 
-docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 approved local-only, independent audit not yet cleared; 1 CLEAR local only, waiting for 0; 2 BLOCKED pending architecture and actual stack checks; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
+docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete, independently approved and audit PASS (local only); 1 CLEAR local only, waiting for 0; 2 BLOCKED pending architecture and actual stack checks; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
 
 ## Goal
 
@@ -25,7 +25,7 @@ Full pack reuse rather than extraction: five days old at boot and same event. Si
 | Step | Status / verified artifact | Seat settings |
 |---|---|---|
 | 0a | done by §10 full reuse, not newly run or audited this episode: docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md; all 17 files compared byte-for-byte to resources.zip | supplied prior session unknown |
-| 0 | committed and independently approved Torn Stubs brief; fresh conformance audit pending before step acceptance | pinned request gpt-6.2-astra/xhigh; effective unobservable |
+| 0 | done: docs/idea-forge/2026-12-21-torn-stubs-brief.md; independent approval and audit PASS; verified local bundle and exact kickoff | pinned request gpt-6.2-astra/xhigh; effective unobservable |
 | 1 | pending; neither spec nor plan exists | none dispatched |
 | 2 | pending; no build, gates or tests claimed | none dispatched |
 | 2.5 | not in private run list; recording and upload excluded | n/a |
@@ -35,11 +35,11 @@ Lead/worker campaign request gpt-6.2-astra/xhigh. Effective session model and ef
 
 ## Next action
 
-Hub released P06 after P05 parked. Verify one selected committed brief and complete framing, then obtain fresh conformance audit PASS (independent Step 0 approval is complete). Only the hub can start the separate Architect episode after PASS.
+Step 0 finished, independent approval and audit PASS. Hub to start the separate fresh Architect episode from P06-step0.bundle and current P06-ARCHITECT-KICKOFF.md when resourced; re-probe its actual local session. No Step 1 action in this episode.
 
 ## Open blockers
 
-No person action requested or outward capability needed. Independent approval is complete; conformance re-audit is pending. Stack architecture is downstream.
+No person action requested or outward capability needed. Independent approval and corrected conformance audit have passed. Stack architecture is downstream.
 
 ## Decisions
 
@@ -268,3 +268,9 @@ First fresh independent audit at 197942bc88b2aff14515aee69aeae1ebd1edd2b3 return
 2. Supplemental Architect-prompt read digest added to committed receipt and independently compared with original ZIP bytes.
 3. Current status, blocker and next action now reflect slot released, four framing objections handled, corrected brief independently approved; only re-audit remains. Explicit original to rewrite labels are separate from the excluded ledger comparator names.
 4. Restored stock literal after the exact pack path in the Architect DOCS line. Corrected kickoff SHA e8e10ca295a6c63b9324d9a73e8a36c312da544a1b792ea91bac2e746a056878; historical independently reviewed kickoff abe625557d71c7d8d944678cf0ace80eb0e8ff8c5899bb75ea9bc5b52aeae9e1 preserved byte-for-byte in evidence/forge/architect-kickoff-v1.md. The only difference is the literal stock parenthetical, neither PROJECT nor DOCS paths/constraints changed. The approved brief remains exactly SHA 7403b3928626dc69c39b29f6bec92d1719ede387f21c81cac601a020e12cc868. No new claim, downstream dispatch, or wider authority. Re-audit the corrected clean main and full exact kickoff, not a stale receipt.
+
+### Final conformance and episode timing
+
+Step 0 PASS on audited clean main cb4c5617fd6851a6a606d62a09f2d190183643c8. One bounded correction/re-audit round, four objective receipt/template fixes, no scope/brief change. Independent quality approval remains separate. Final metadata commit records only this accepted audit and time; approved/audited brief SHA256 7403b3928626dc69c39b29f6bec92d1719ede387f21c81cac601a020e12cc868; audited exact stock-derived Architect kickoff SHA256 e8e10ca295a6c63b9324d9a73e8a36c312da544a1b792ea91bac2e746a056878. Re-audit patch SHA256 b0e9bcd063b39532b0d321762fe547d3f70dccc86b057838cf1f26bb7e39ae65; full verified handoff bundle main includes these closing records. No Step 1 dispatch or product; public gates excluded.
+
+Episode 2: 2026-12-21T22:35:43Z → 2026-12-21T23:08:54Z; 1991s active, including all internal serial review waits. Episode 1 126s; cumulative 2117s active, 8683s remaining under 10,800s cap. Earlier hold ended at Episode 2 start and was not included. Corrections: original deeper lens transport excluded before actual blind use, one required C supplemental draw after true dedupe, one formatting approval repair and one conformance repair. No comparative revisit, cold-reader rewrite, restart or user wait. Next active clock starts only on explicit hub dispatch.
