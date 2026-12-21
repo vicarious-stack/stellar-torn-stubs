@@ -499,3 +499,14 @@ GATE: ℹ pass 4
 ℹ fail 0
 ```
 Independently recreated RED from accepted dependency base with prospective test files only (SHA256 e1ac491ff375b58cd12e002eee45252c8cfa86148db4679f8368c218fd334ef0), then actual exact GREEN (SHA256 29fca5169b3ba6782257b99fb4c6d360868ca6678386866c297eae9ab6b0e84e) from scoped worker payload on the clean current acceptance candidate. Correct expected RED cause and planned passing count/return code, approved content and same byte hashes on canonical staged commit; lead-owned format-patch SHA256 51fea2fb8278d7eca58ecc9f4af26805dd9b03d97d843e613bc6ee97be34001a, complete acceptance bundle SHA256 d4d3a23a27580b9a31768c6d2fa61573bf7eb8745ae3038bfe7094dbb2264045. Exact Files scope: src/evidence.ts, test/evidence.test.ts. Full receipt step2/proof/task4/receipt.json. No output claimed beyond actual gates.
+
+### Step 2 torn-stubs:5 — exact scoped acceptance
+
+Dispatched 2026-12-21T23:48:17Z; lead acceptance 2026-12-21T23:49:14Z · issued prompt SHA256 ac4a4e58b1834c002b2701ec7941248797bf4ce1577bc39dc8a4948029d3488f · dispatch main 5143298960270015c49122c56a3308181dd330b4, issued bundle SHA256 3100515cd854afd1ef66d7b6eda9941139093c81bba57a2f432d0fdc8330a1a1 · canonical precommit 5143298960270015c49122c56a3308181dd330b4 and exact planned subject “feat: assemble and exercise the standalone Torn Stubs rehearsal” at 60998f65286c414fb611176722166e14d29e5f88. Requested gpt-6.2-astra/xhigh; effective unobservable. Raw worker diff SHA256 a9a13848ec4ab11cc3c43fd57006ff4b96175fafc0fe961d7c6dfe2d71f8f935; actual unedited RESULT bytes SHA256 136d4aa9bec9dcc413fdcee5c1e47a419ac59a7bb809d5df53542b50912e2b83.
+```
+RESULT: DONE
+FILES: src/build.ts, src/controller.js, test/demo.test.mjs
+GATE: ℹ pass 4
+ℹ fail 0
+```
+Independently recreated RED from accepted dependency base with prospective test files only (SHA256 a94b5f2213f9f697b124395cf10d212f91f925b8c64fd8b6549a23b0d0e3ff14), then actual exact GREEN (SHA256 ebd9eaaea6c9b86b55badeab9edc4f21c575873a0b5e9b773b4787e8c77e74a2) from scoped worker payload on the clean current acceptance candidate. Correct expected RED cause and planned passing count/return code, approved content and same byte hashes on canonical staged commit; lead-owned format-patch SHA256 0b4de5f25fcb46daef7a4c335706b91f17779aa7a01537e4e523adf2280ffc84, complete acceptance bundle SHA256 25a40d041abe739b776a6c951fb96e49cb1313b6877956771a1134b86f0bafa6. Exact Files scope: src/build.ts, src/controller.js, test/demo.test.mjs. Full receipt step2/proof/task5/receipt.json. No output claimed beyond actual gates.
