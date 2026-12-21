@@ -274,3 +274,55 @@ First fresh independent audit at 197942bc88b2aff14515aee69aeae1ebd1edd2b3 return
 Step 0 PASS on audited clean main cb4c5617fd6851a6a606d62a09f2d190183643c8. One bounded correction/re-audit round, four objective receipt/template fixes, no scope/brief change. Independent quality approval remains separate. Final metadata commit records only this accepted audit and time; approved/audited brief SHA256 7403b3928626dc69c39b29f6bec92d1719ede387f21c81cac601a020e12cc868; audited exact stock-derived Architect kickoff SHA256 e8e10ca295a6c63b9324d9a73e8a36c312da544a1b792ea91bac2e746a056878. Re-audit patch SHA256 b0e9bcd063b39532b0d321762fe547d3f70dccc86b057838cf1f26bb7e39ae65; full verified handoff bundle main includes these closing records. No Step 1 dispatch or product; public gates excluded.
 
 Episode 2: 2026-12-21T22:35:43Z → 2026-12-21T23:08:54Z; 1991s active, including all internal serial review waits. Episode 1 126s; cumulative 2117s active, 8683s remaining under 10,800s cap. Earlier hold ended at Episode 2 start and was not included. Corrections: original deeper lens transport excluded before actual blind use, one required C supplemental draw after true dedupe, one formatting approval repair and one conformance repair. No comparative revisit, cold-reader rewrite, restart or user wait. Next active clock starts only on explicit hub dispatch.
+
+## Episode 3 · Step 1 Architect
+
+Started 2026-12-21T23:11:02Z, prior cumulative 2,117 seconds, 8,683 seconds remained at release. Incoming complete Step 0 bundle and exact corrected serialized kickoff re-verified. Same locked contract, existing open pool, private scope; no further idea generation. No implementation or product tests authorized. Attested only current Git version, local configured identity and canonical main/verified complete kit, no remotes or external activity. In-session model/effort not attested; explicit requests gpt-6.2-astra/xhigh per role.
+
+### Original kit read receipt
+
+- b7c4db7ed2076b9d8cfd88803c926298cb6429aec07854a41fd93db3d58cfba3  README.md
+- 56b76d354963c7792e246a668f6002f5f534c352686f58730471c5508a27660a  references/roles.md
+- 5a37677d693187220dae5d1e85f11002572e54c135b026800250b12784c93521  references/conventions.md
+- 3bb0da2a5407724ea97a13122e53c2a9099f8d849dd1e14905c419da7392750d  references/repo-bootstrap.md
+- b8dfadd32572b7e5174c187064f9855304220f8813e62b71a38ca6c3028ea5ad  references/campaign-contract.md
+- fa98367a3acac5eae7fbdf3304482327a4b9161e15b10a085dd75d6524700f21  references/tollgate.md
+- 182a5ed58f12d4216972861461afb886c73da694365be65d30b6751e1522ff2c  references/model-routing.md
+- 5a1fb952de6228aad9d3361e103845c23f641088cae0e699f048619534abdac0  guide/SKILL.md
+- 257b91f891ca7085d780b3f52d55c6f7d331315e40b0504c7b353ac55616f022  autopilot/SKILL.md
+- f9caaab61ff7701d46202233454090eee1bf535b835b1a7f86e4e55a29fb93ff  architect/SKILL.md
+- c9ac2b5cd47b17331ec7cc210cd84d046ba18d8cf184103a9b38040415b32da9  prompts/INVOKE_ARCHITECT.md
+- 7dc8b2da37ddfbcf7cafc88a426d25470e27bc2ae3bb657a7d2a1c7517820a91  references/task-contract.md
+- afd81ab910cd86e0d828ce565f8ded6c678a512f383fcf2682dddbaa71e5dee5  references/readme-schemas.md
+- 421e8f05c625e96e508a6456ee6c726d7e1831623836f0eaf4471a6d52226955  references/pipeline-fallback.md
+- 3f43d69e86427ee17b90e5c24cc5ef756443bd1f0993dd3a1354868f1a23a1cc  references/vendor/superpowers/UPSTREAM.md
+- bba47904a7f6bbee3bf8a107ebbe84e65d392be683bbb898ded736b29e415f90  references/vendor/superpowers/brainstorming/SKILL.md
+- 12cb5ed58aef41b8da6fbb505547c71ca3f5658c83b66ca6e556c936308b3189  references/vendor/superpowers/brainstorming/spec-document-reviewer-prompt.md
+- 4fd4627d2c02367879c0307d7249270bed633317ff9be82e926a6d57bf5d331b  references/vendor/superpowers/writing-plans/SKILL.md
+- 6fce2aa83c63715697e9dd86050c820716100b91efbd9f12bab8477ecc060256  references/vendor/superpowers/writing-plans/plan-document-reviewer-prompt.md
+
+### Architect headings verbatim
+
+- # Architect
+- ## What this is
+- ## Why decompose at all
+- ## Build on existing skills — do not reinvent
+- ## The pipeline
+- ### Stage 1 — Ingest
+- ### Stage 2 — Brainstorm into a spec
+- ### Stage 3 — Decompose into plans
+- ### Stage 4 — Review and hand off
+- ## Output layout
+- ## Hard rules
+- ## When NOT to use this skill
+
+### Architect stages
+
+- [ ] Stage 1 ingest
+- [ ] Stage 2 brainstorm, design approval before spec, then written-spec approval
+- [ ] Stage 3 plans only after spec sign-off
+- [ ] Stage 4 reviewed plans, task manifest, exact conformance and submission draft/tollgate stack requirements
+
+### Architect Decisions
+
+- Which Step 0 baton governs? → Approver verified Torn Stubs brief, final audit valid, exact corrected file P06-ARCHITECT-KICKOFF.md. Source: Episode 2 accepted return, current hub release, and digested Git clone.
