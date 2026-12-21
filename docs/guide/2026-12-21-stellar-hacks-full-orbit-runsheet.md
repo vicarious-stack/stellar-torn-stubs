@@ -10,7 +10,7 @@ Pipeline-created projects/P06/repo on Dot cloud; local private Git main, no remo
 
 ## Tollgate
 
-docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete, independently approved and audit PASS (local only); 1 accepted and audited local only; 2 actual six-task local build and clean verification complete; final independent conformance pending; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
+docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete, independently approved and audit PASS (local only); 1 accepted and audited local only; 2 actual six-task local build and clean verification complete; final independent conformance PASS; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
 
 ## Goal
 
@@ -27,7 +27,7 @@ Full pack reuse rather than extraction: five days old at boot and same event. Si
 | 0a | done by §10 full reuse, not newly run or audited this episode: docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md; all 17 files compared byte-for-byte to resources.zip | supplied prior session unknown |
 | 0 | done: docs/idea-forge/2026-12-21-torn-stubs-brief.md; independent approval and audit PASS; verified local bundle and exact kickoff | pinned request gpt-6.2-astra/xhigh; effective unobservable |
 | 1 | done: approved spec/plan, exact six-task manifest projection, stack report/private draft, independent conformance PASS | requested gpt-6.2-astra/xhigh; effective not attested |
-| 2 | six private scoped tasks accepted; full clean 14/14, actual entrypoint and private archive verified; independent conformance pending | requested gpt-6.2-astra/xhigh, effective unknown |
+| 2 | done: six private scoped tasks accepted; full clean 14/14, generated entrypoint and private archive verified, and independent conformance PASS | requested gpt-6.2-astra/xhigh, effective unknown |
 | 2.5 | not in private run list; recording and upload excluded | n/a |
 | 3 | closing not in private run list; no portal interaction or submission | n/a |
 
@@ -35,11 +35,11 @@ Lead/worker campaign request gpt-6.2-astra/xhigh. Effective session model and ef
 
 ## Next action
 
-Episode 4: six private build tasks and clean artifact verification are complete. A fresh independent auditor verifies conformance on the corrected local head; the lead then hands the private bundle and portable ZIP to the hub only on PASS. No later outward step.
+Finished within the owner-authorized private run list. Deliver the private complete source bundle and portable offline archive to the hub. No authorized P06 step remains; video and submission were excluded at lock. Workers wanted 0.
 
 ## Open blockers
 
-No person action requested or outward capability needed. Step 0 conformance is accepted. Step 1 conformance accepted and Step 2 released/completed locally. Only the fresh build conformance audit remains, no owner action.
+No blocker inside the completed private run list. Outward actions are excluded, not completed or awaiting silent execution. No person action requested.
 
 ## Decisions
 
@@ -544,7 +544,7 @@ All six task subjects are present as real scoped commits and acceptance receipts
 - [x] ## Mid-build regeneration
   - CONDITIONAL NOT TRIGGERED: no changed plan/spec or manifest projection, no task plan bug; earlier Step 1 corrections were before build.
 - [x] ## When the build is green (the hand-off you owe the user)
-  - PASS locally pending independent conformance: fresh-clone 14/14, separately verified direct same-shape SDK pair, faithful generated HTML click harness, portable private extract and byte-identical repeat. No public-facing tail consent; deliver only to hub via private artifacts.
+  - PASS locally; final independent conformance PASS: fresh-clone 14/14, separately verified direct same-shape SDK pair, faithful generated HTML click harness, portable private extract and byte-identical repeat. No public-facing tail consent; deliver only to hub via private artifacts.
 - [x] ## Parallelism (optional)
   - APPLIED only Task 1 and Task 2, disjoint root files, same frozen dispatch base, isolated clones, canonically gated and committed in plan order. All remaining tasks had one ready, ran serially.
 - [x] ## What you do NOT need in this mode
@@ -586,3 +586,11 @@ Started 2026-12-21T23:40:16Z UTC after 3,789s prior active. Internal serial role
 - 4555d66c3100434ed68ae042ecce8c074973185ad5654fe4b9a8327eaaf9f6f1  demo-studio/SKILL.md
 - 144f3068a8b63ac4981688efad7ee77d6f10d2288da5bb0446f21c92a001679c  prompts/INVOKE_DEMO_STUDIO.md
 - 2d6b2e55134a9c8dd7a0c06597831635afdf1e7fb9930e3da9930e8d7121c090  references/faucets/README.md
+
+### Episode 4 final independent conformance and private handoff
+
+Step 2 PASS on exact audited main aba349891867345e3c07ffa7fec1fdaba09e01b7. Scoped independent final audit patch SHA-256 8325e24dd5dc827950b6388093e87696a5d5301e32330481c80bebe7070dfa70. No approved spec, plan, manifest, source, tests, lock, fixture, README, or portable artifact bytes changed from the verified build. Step 0 and Step 1 prior independent PASS decisions remain applicable. Run list complete; no public tail, no browser tooling or model-setting attestation. See the evidence archive for all exact raw receipts and scoped transport.
+
+PASS 2 after one documentation-only fix round: first independent review verified the substantive receipt chain and portable artifact, but found a stale live episode/owner line and a mistyped archive digest. Both were corrected in the guide, and the fresh second auditor independently verified the exact limited diff, all six task acceptances, and byte-identical portable artifact including the extracted emitted-controller replay. The audit also verified the separate, actually belated lead-only read record of three conditional excluded kit references. First and second one-file audit patches and exact sealed inputs retained. No product code, evidence threshold, planned work, artifact, or authorization changed; no install/plan gate/new build/browser execution by the audit roles.
+
+Episode 4 active: 2026-12-21T23:40:16Z → 2026-12-21T23:56:59Z; 1003s including internal waits, 4792s cumulative across four episodes, 6008s unused under the 10,800s cap. This timestamp marks private work complete; remaining file sealing is completion receipt processing only. Zero out-of-scope actions, and no person action asked. No video file or URL, deployment address, payment or chain transaction, public repository or submission confirmation exists. The private prototype is local rehearsal only; never an admission decision or verification of a real payment. No valid START AT for further automated steps under this lock.
