@@ -182,3 +182,6 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 
 - Two genuinely independent initial scorecards applied via Git to their own four-input blackbox bundles; exact 32 ID membership, 128 axes each, reasons and 10 original pairs per role. Model/effort pin requested, effective unknown. Patch SHA256  bc71bb4d6520583d51108d4c27a24d9b11935dc94b1a6de5c58b1afa56c52281 and 45a80b2634c202fc9baf4622f7aa753444567d95a3dc90e89e67929755963e3d.
 - There were zero ≥2-point disagreements across the actual 128 axis comparisons. Applied arithmetic means; no reconciliation condition met (ideation-rubric.md Step B). Each judge next gets only its own evidence and the ten consensus top-five pairs. No inter-judge cross-observation.
+
+- [x] Step 3.2 consensus pairwise passed: both original blind judges assessed all ten exact consensus pairs, no WOW corrections needed, no ≥2 disagreement. Their original and follow-up one-file patches are separately sealed.
+- [x] Steps 3.3–3.4 targeted published primary comparison and white space. Device-free read-only and tied to task, not observer intuition. Closest sources and query/gap proofs archived: J20, J33 and J26 narrow white-space; J18 and J23 incremental, Novelty set to 2. Unresearched provisional Novelty capped at 3 (clipped to 2 where applicable). No broad nonexistent-competitor claim.
