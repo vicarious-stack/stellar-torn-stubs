@@ -14,7 +14,7 @@ docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete
 
 ## Goal
 
-Create one differentiated, useful, tested local project under the real event criteria. Distinct problem or mechanism from every ledger entry. Step 0 sets the actual product goal; none chosen here.
+Create one differentiated, useful, tested local project under the real event criteria. Distinct problem or mechanism from every ledger entry. Selected in Step 0: Torn Stubs, a private one-click synthetic rehearsal that marks only receipt-to-payment pairings shared by every valid complete assignment.
 
 ## Strategy decisions
 
