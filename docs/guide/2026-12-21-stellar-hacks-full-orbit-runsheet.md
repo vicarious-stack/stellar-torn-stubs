@@ -391,3 +391,7 @@ Started 2026-12-21T23:11:02Z UTC. Prior cumulative 2,117s; 8,683s remained at la
 - 2026-12-21T23:29:31Z — plan-review-r1 · returned APPROVED.
 - 2026-12-21T23:29:51Z — architect-stage4 · launched.
 - 2026-12-21T23:31:17Z — architect-stage4 · returned.
+
+### Independent audit correction round
+
+The actual first conformance report (patch SHA256 94179b0225f51480fa5236cfa7be8e1c5c9b5167ebaad28632336ce5ef4b3f0b) returned two genuine deviations. Original sealed architect-ingest instructed the supervisor's roles map and the worker receipt acknowledged it; preserve both, never erase or claim that worker was unexposed. A fresh independent ingest replay gets a physically allowlisted ZIP derived byte-for-byte from the same original kit, original accepted Step 0 bundle only, unchanged sealed stock kickoff, no downstream roles, decisions, hints or previously issued results. This role verifies the same ingest and independently locates the meaningful fixture control question. If materially different revisit affected approvals, otherwise log equivalence without rewriting architecture. The map-holding lead only belatedly read the full directly referenced orchestrator/SKILL.md from exact original kit at 2026-12-21T23:35:19Z (not backdated/issued to Architect), SHA256 33dfe6db6f4e847d347377847a4584bc7457a434f2401dfef3abdb7c2f5bbc83. The stock native handoff and approved zero-gated-task manifest are compatible; the local-only wrapper and contract override push/offer of external phases, and the separate build boot still re-probes before dispatch. No build was started.
