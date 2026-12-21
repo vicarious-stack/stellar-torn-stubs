@@ -488,3 +488,14 @@ GATE: ℹ pass 1
 ℹ fail 0
 ```
 Independently recreated RED from accepted dependency base with prospective test files only (SHA256 46305c381980fbe37486aa5ed71ba0aa28dd29f0abeb479955a68b1e97b6623d), then actual exact GREEN (SHA256 1459431598d430b700158b1389f83401de33c3425384d5cd0263c9dee8802530) from scoped worker payload on the clean current acceptance candidate. Correct expected RED cause and planned passing count/return code, approved content and same byte hashes on canonical staged commit; lead-owned format-patch SHA256 72ba5b4af6d8059544c2ae0138e9248d0f7827d24e63953dc6f15fd10b30a8a7, complete acceptance bundle SHA256 c5c2d4bf6cdf56b64b375d5618a41bef7a9f735054c9356c822b7db205baaba4. Exact Files scope: fixtures/presets.json, fixtures/registry.json, src/fixture-source.ts, test/fixtures.test.ts, tools/write-fixtures.ts. Full receipt step2/proof/task3/receipt.json. No output claimed beyond actual gates.
+
+### Step 2 torn-stubs:4 — exact scoped acceptance
+
+Dispatched 2026-12-21T23:47:14Z; lead acceptance 2026-12-21T23:48:00Z · issued prompt SHA256 5f66933935d5eff9f78585d6a0e77086a15a320eeed13a367198bec942bd8c5b · dispatch main b33fba5c5cc824b2efcac01088f1b3187392ee3f, issued bundle SHA256 615bce2b61f6de4c936bf9a808c6564d7bbc555e7434712120978fbaccabcb0a · canonical precommit b33fba5c5cc824b2efcac01088f1b3187392ee3f and exact planned subject “feat: validate the offline known XDR pair before matching” at e8e83649137849f546e7a877a6fcb06392010633. Requested gpt-6.2-astra/xhigh; effective unobservable. Raw worker diff SHA256 383e9d4a4071282c5d4c9f4ad5feda1181d47c69864aac3fdaef05a42cf48a18; actual unedited RESULT bytes SHA256 80a7855ea9dc462a532aaa0c17653ab1a308f41d5c819e21ac70a26499699583.
+```
+RESULT: DONE
+FILES: src/evidence.ts, test/evidence.test.ts
+GATE: ℹ pass 4
+ℹ fail 0
+```
+Independently recreated RED from accepted dependency base with prospective test files only (SHA256 e1ac491ff375b58cd12e002eee45252c8cfa86148db4679f8368c218fd334ef0), then actual exact GREEN (SHA256 29fca5169b3ba6782257b99fb4c6d360868ca6678386866c297eae9ab6b0e84e) from scoped worker payload on the clean current acceptance candidate. Correct expected RED cause and planned passing count/return code, approved content and same byte hashes on canonical staged commit; lead-owned format-patch SHA256 51fea2fb8278d7eca58ecc9f4af26805dd9b03d97d843e613bc6ee97be34001a, complete acceptance bundle SHA256 d4d3a23a27580b9a31768c6d2fa61573bf7eb8745ae3038bfe7094dbb2264045. Exact Files scope: src/evidence.ts, test/evidence.test.ts. Full receipt step2/proof/task4/receipt.json. No output claimed beyond actual gates.
