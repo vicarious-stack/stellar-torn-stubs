@@ -25,7 +25,7 @@ Working product 30 · Innovation 25 · Market fit 25 · Code quality 20. Ties go
 
 ## Why it wins
 
-[Nuweb’s published ticketing reconciliation workflow](https://learn.nuwebgroup.com/checkout-commerce/what-are-payment-settlement-and-reconciliation-in-ticketing) describes matching stable identifiers and handling exceptions. The narrow Innovation edge is visible when identifiers are missing: Torn Stubs can justify one unchanged receipt-to-payment match across both valid assignments while leaving the two swappable stubs on hold, a use of general matching techniques for ticket admissions that is not established by Nuweb’s published workflow. This is a workflow twist, not a claim of a new matching algorithm.
+[Nuweb’s published ticketing reconciliation workflow](https://learn.nuwebgroup.com/checkout-commerce/what-are-payment-settlement-and-reconciliation-in-ticketing) describes matching stable identifiers and handling exceptions. The Innovation edge is a ticketing workflow, not a new algorithm: with identifiers missing, the rehearsal can show which receipt keeps the same payment in both valid assignments and why the other two stay on hold, a decision Nuweb’s published workflow does not describe.
 
 ## Demo money shot
 
