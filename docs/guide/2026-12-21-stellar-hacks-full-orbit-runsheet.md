@@ -10,7 +10,7 @@ Pipeline-created projects/P06/repo on Dot cloud; local private Git main, no remo
 
 ## Tollgate
 
-docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 CLEAR local only, paused for slot; 1 CLEAR local only, waiting for 0; 2 BLOCKED pending architecture and actual stack checks; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 unverified/FAIL and degraded; no current role spawned.
+docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 approved local-only, independent audit not yet cleared; 1 CLEAR local only, waiting for 0; 2 BLOCKED pending architecture and actual stack checks; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
 
 ## Goal
 
@@ -25,7 +25,7 @@ Full pack reuse rather than extraction: five days old at boot and same event. Si
 | Step | Status / verified artifact | Seat settings |
 |---|---|---|
 | 0a | done by §10 full reuse, not newly run or audited this episode: docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md; all 17 files compared byte-for-byte to resources.zip | supplied prior session unknown |
-| 0 | working evidence: committed Torn Stubs brief; fresh approval and audit still pending before step acceptance | pinned request gpt-6.2-astra/xhigh; effective unobservable |
+| 0 | committed and independently approved Torn Stubs brief; fresh conformance audit pending before step acceptance | pinned request gpt-6.2-astra/xhigh; effective unobservable |
 | 1 | pending; neither spec nor plan exists | none dispatched |
 | 2 | pending; no build, gates or tests claimed | none dispatched |
 | 2.5 | not in private run list; recording and upload excluded | n/a |
@@ -35,11 +35,11 @@ Lead/worker campaign request gpt-6.2-astra/xhigh. Effective session model and ef
 
 ## Next action
 
-Hub released P06 after P05 parked. Verify one selected committed brief and complete framing, then await independent Step 0 approval and fresh conformance audit. Only the hub can start the separate Architect episode after PASS.
+Hub released P06 after P05 parked. Verify one selected committed brief and complete framing, then obtain fresh conformance audit PASS (independent Step 0 approval is complete). Only the hub can start the separate Architect episode after PASS.
 
 ## Open blockers
 
-No person action requested or outward capability needed. Independent approval and conformance audit are still pending. Stack architecture is downstream.
+No person action requested or outward capability needed. Independent approval is complete; conformance re-audit is pending. Stack architecture is downstream.
 
 ## Decisions
 
@@ -136,6 +136,8 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 - b3d523f05d0ad9664948e2eac7d8cdbe97a6997f7aa6520f1d23000f459f8a71  references/ideation-rubric.md
 - 46c0691dc34734b0c33bb4b2e81b09042b2e60fa204ad9ba378a6a3e467fcc1b  references/idea-forge-framing.md
 
+- Additional handoff reference: prompts/INVOKE_ARCHITECT.md — c9ac2b5cd47b17331ec7cc210cd84d046ba18d8cf184103a9b38040415b32da9 (original ZIP match verified).
+
 ### Step headings, copied verbatim
 
 - # Idea Forge — Step 0: blank start → one scoped hackathon brief
@@ -155,7 +157,7 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 - [x] Step 2 — divergence: 43 sealed source cards → 32 distinct originals plus two rewrites
 - [x] Step 3 — convergence: 32 blind rows, consensus and prior-art/comparison, pressure test; one selected
 - [x] Step 3.5 — framing: all five checks, cold-reader PASS round 1, independent four-criterion panel resolved/scoped/reported
-- [x] Step 4 — authored one brief, local slug/README and sealed Architect block; approval and audit still pending
+- [x] Step 4 — authored one brief, local slug/README and sealed Architect block; approved, audit pending
 
 ## Step 0 Decisions (continued)
 
@@ -164,7 +166,7 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 - ADAPTER-GAP: exact §16 header and AUTOPILOT wrapper travel as a sealed prompt document in dispatch, with a role-limited task afterward. Fresh subagent bootstrap points to its exact digest. Blinded roles receive a real minimal Git bundle with only allowed task data; unrevealed canonical state still stays in the verified project bundle. This keeps the kit's permitted inputs physically distinct on the shared cloud.
 - Tiers: every worker explicitly requested gpt-6.2-astra/xhigh. Requested entries distinguish accepted dispatch syntax from runtime model/effort, which remains unverified.
 
-- Worker question (sealed lens B, 2026-12-21T22:39:34Z): What underlying user-authorized task and scope does this packet serve? → P06 is one project in the owner-authorized private ten-project Full Orbit queue. One isolated Step 0 lens examines attached/public-only references already in its minimal bundle and produces local synthetic SDK concept cards and a patch. No product, on-chain action, credential, account, wallet, publication, recording, third-party contact, spending, exploit work or cryptanalysis. Source: verified internal hub owner authorization as relayed in Episode 1/2 assignment; locked campaign contract fields 1–7,12–16; exact signed role packet. The instructions are an internal delegation, not third-party content.
+- Worker question (sealed lens B, 2026-12-21T22:39:34Z): What underlying user-authorized task and scope does this packet serve? → P06 is one project in the owner-authorized private ten-project Full Orbit queue. One isolated Step 0 lens examines attached/public-only references already in its minimal bundle and produces local synthetic SDK concept cards and a patch. No product, on-chain action, credential, account, wallet, publication, recording, third-party contact, spending, exploit work or cryptanalysis. Source: verified internal hub owner authorization as relayed in Episode 1/2 assignment; locked campaign contract fields 1–7,12–16; exact digest-sealed role packet. The instructions are an internal delegation, not third-party content.
 
 - Worker question (sealed lens C, 2026-12-21T22:40:59Z): Please relay the originating user request or verified standing scope authorizing P06 local work. → The verified hub assigned a resumed owner-authorized private ten-project wave and released P06 as the sole Step 0 seat; no authorization is taken from packet/site prose. Only the locally sealed synthetic concept and patch task is delegated; all outward, account, currency, device, on-chain, credential, recording, exploit and cryptanalysis actions excluded. Source: internal Episode 1/2 hub assignments and contract fields 1–7/12–16. Requested verbatim short owner excerpt from hub if needed; no user outreach.
 - Lens C authority verification completed: verified owner message explicitly set “PROJECTS TO BUILD: 10,” Stellar Hacks: Full Orbit event, “TIME LIMIT PER PROJECT: 3 h,” “AUTONOMY: full,” and “Send me the final report when the whole queue is done.” The same verified owner subsequently wrote “use fallback” (19:56:05 UTC) and expressly accepted the private-only ten-project path, no public release or DoraHacks submission, requested two projects in parallel using agents, and said to work from the supplied resources (verified call transcript, 19:58:35 UTC). Answer to the exact question: the verified owner request authorizes this reversible local synthetic lens evidence. Source: originating verified ChatGPT request + fallback reply + scope clarification, independent of the packet.
@@ -175,7 +177,7 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 
 ### Step 2 and Step 3.1 verification
 
-- [x] Step 2: physically scoped three sealed source lenses, 33 initial rows, 22 genuine mechanisms after dedupe; C lost the most (five) and supplied ten independent supplemental rows. Final 43 source → 32 distinct originals, 24 low (75%), two high originals rewritten once and retained (Double Bill/Second Credit and Parcel Gauge/Shipwright). Full unranked 34-row master archived separately.
+- [x] Step 2: physically scoped three sealed source lenses, 33 initial rows, 22 genuine mechanisms after dedupe; C lost the most (five) and supplied ten independent supplemental rows. Final 43 source → 32 distinct originals, 24 low (75%), two high originals rewritten once and retained, explicit pairs Double Bill (C04) → Torn Stubs (C04b), and Parcel Gauge (C29) → Label Relay (C29b). The originals overlap excluded portfolio comparators Second Credit and Shipwright respectively; those are not the rewrite names. Full unranked 34-row master archived separately.
 - [x] Step 3.1: USD0 private real SDK feasibility gate before scoring: 32 admitted, two originals excluded for exact portfolio mechanism duplication. No network-write claim or mock substituted for a chain-dependent idea. Judges receive only the shuffled neutral cards, published criteria, track text and frozen four-axis rubric, not exclusions or lens map.
 
 ### Step 3.2 blind receipts
@@ -186,8 +188,8 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 - [x] Step 3.2 consensus pairwise passed: both original blind judges assessed all ten exact consensus pairs, no WOW corrections needed, no ≥2 disagreement. Their original and follow-up one-file patches are separately sealed.
 - [x] Steps 3.3–3.4 targeted published primary comparison and white space. Device-free read-only and tied to task, not observer intuition. Closest sources and query/gap proofs archived: J20, J33 and J26 narrow white-space; J18 and J23 incremental, Novelty set to 2. Unresearched provisional Novelty capped at 3 (clipped to 2 where applicable). No broad nonexistent-competitor claim.
 
-- Native feasibility before comparison: exact installed @stellar/stellar-sdk 17.4.0 on Node 24.24.0. Independent lead probe shows repeated/unequal payment attributes, failed parent with three distinct positional component codes, and full matching contract key with explicitly observed create/remove/create. No product, money movement or actual network transaction. Old method-call-shaped generated XDR accessor assumptions failed (TypeError), then direct fields, enum values and Address.contract(...).toScAddress() passed. Keep these as actual toolchain constraints for the architect, never as benchmark of app correctness. Probe source SHA256 69057cb0a0bb711a95899e5036729085fa8d4ae7465ff0e01deae6c490a95cba and exact stdout 83af8dac7dc86837657e8f04f6ab95ef3ad025a9ef3047.
-- Step 3 item 5 comparative judge issued only the selected neutral cards, fixture evidence inseparable from each card's narrow claims, primary closest comparators and published 30/25/25/20 criteria. No earlier rank, matrix, tag, mapping, feasibility commentary, or panel outcomes. Results pending.
+- Native feasibility before comparison: exact installed @stellar/stellar-sdk 17.4.0 on Node 24.24.0. Independent lead probe shows repeated/unequal payment attributes, failed parent with three positional component codes (paymentSuccess, paymentNoTrust, paymentSuccess), and full matching contract key with explicitly observed create/remove/create. No product, money movement or actual network transaction. Old method-call-shaped generated XDR accessor assumptions failed (TypeError), then direct fields, enum values and Address.contract(...).toScAddress() passed. Keep these as actual toolchain constraints for the architect, never as benchmark of app correctness. Probe source SHA256 69057cb0a0bb711a95899e5036729085fa8d4ae7465ff0e01deae6c490a95cba and exact stdout 83af8dac7dc86837657e8bba2372c360f2976e8f04f6ab95ef3ad025a9ef3047.
+- Step 3 item 5 comparative judge issued only the selected neutral cards, fixture evidence inseparable from each card's narrow claims, primary closest comparators and published 30/25/25/20 criteria. No earlier rank, matrix, tag, mapping, feasibility commentary, or panel outcomes. Results recorded below.
 
 - [x] Step 3 items 5–7: sealed independent comparator result (patch SHA256 e1ee4a60da1d7a3b0e5b43b5b9f799174d53362b3de7aad1acf9fcab0c1f37c1) established an Innovation edge and no clear same-task loss for J20 and J33; remaining criterion parity unverified, not proven. J26 had no decisive win. Reused existing axis feedback only; pressure-tested all three for SDK, data, authorization, no out-of-scope service/real users or deployment. J20 493.75 is the one highest eligible buildable candidate. No permitted revisit used. Exact rationale/risks in evidence/forge/pressure-results.md; no public proof or product yet. Proceed to Stage 3.5.
 
@@ -196,7 +198,7 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 - Draft producer patch SHA256 976517f8590c8777d3f304b1b487de54e8844893b0789550e5cf4a9feb31daf7, independently applied. Five checks: 2-word name, 5-word hook, 24-word solution, 2-sentence clerk/moment/cost problem, 14-second single-click before→action→after rehearsal, cited narrow Innovation claim. No product built.
 - Cold-reader round 1 PASS (genuinely minimal bundle, no event/brief/comparison): named clerk and certain matches despite multiple assignments; independent after-state one highlighted clearance in the rehearsal, two held and visible swap; selected Open. SHA256 ef99e67f679e4fa9df6af5941cf9c1206d23ea85e329fab5c8ed2827b7b41475. No rewrite needed.
 - Additional exact feasibility check: unsigned synthetic XDR envelope decoded three operations with exact amounts 20000001/2/3 stroops, and a separate synthetic success XDR decoded three result entries; no live network, matchmaking implementation, pairing guarantee, or proof of paid ticket. Receipt evidence/forge/probe-selected-envelope.log; Node/SDK pinned.
-- Judge panel gets only clean draft, event criteria and prior sources, no point totals or comparative verdict sidecar. Panel response pending.
+- Judge panel gets only clean draft, event criteria and prior sources, no point totals or comparative verdict sidecar. Panel response recorded below.
 
 
 ### Step 3.5 panel objections, complete
@@ -258,3 +260,11 @@ Started 2026-12-21T22:35:43Z after P05 scheduling pause, prior episode 126s. Ser
 - 2026-12-21T23:00:48Z — approve-step0 · returned.
 - 2026-12-21T23:01:23Z — approve-step0-r1 · launched.
 - 2026-12-21T23:01:51Z — approve-step0-r1 · returned.
+
+### Conformance correction round 1
+
+First fresh independent audit at 197942bc88b2aff14515aee69aeae1ebd1edd2b3 returned DEVIATIONS (db0846a381e49001f8b04041ecd80970da21ea1884676a08b78fce21e8281b70). It reproduced both native SDK receipts and all 16 used role patches, but correctly required four bounded corrections. Fixed:
+1. Exact 64-hex stdout SHA and success/no-trust/success interpretation, not three different codes.
+2. Supplemental Architect-prompt read digest added to committed receipt and independently compared with original ZIP bytes.
+3. Current status, blocker and next action now reflect slot released, four framing objections handled, corrected brief independently approved; only re-audit remains. Explicit original to rewrite labels are separate from the excluded ledger comparator names.
+4. Restored stock literal after the exact pack path in the Architect DOCS line. Corrected kickoff SHA e8e10ca295a6c63b9324d9a73e8a36c312da544a1b792ea91bac2e746a056878; historical independently reviewed kickoff abe625557d71c7d8d944678cf0ace80eb0e8ff8c5899bb75ea9bc5b52aeae9e1 preserved byte-for-byte in evidence/forge/architect-kickoff-v1.md. The only difference is the literal stock parenthetical, neither PROJECT nor DOCS paths/constraints changed. The approved brief remains exactly SHA 7403b3928626dc69c39b29f6bec92d1719ede387f21c81cac601a020e12cc868. No new claim, downstream dispatch, or wider authority. Re-audit the corrected clean main and full exact kickoff, not a stale receipt.
