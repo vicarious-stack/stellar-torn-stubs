@@ -10,7 +10,7 @@ Pipeline-created projects/P06/repo on Dot cloud; local private Git main, no remo
 
 ## Tollgate
 
-docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete, independently approved and audit PASS (local only); 1 CLEAR local only, waiting for 0; 2 BLOCKED pending architecture and actual stack checks; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
+docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete, independently approved and audit PASS (local only); 1 architecture artifacts structurally verified, independent audit pending; 2 BLOCKED pending Step 1 audit, fresh-session stack checks and build release; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
 
 ## Goal
 
@@ -26,7 +26,7 @@ Full pack reuse rather than extraction: five days old at boot and same event. Si
 |---|---|---|
 | 0a | done by §10 full reuse, not newly run or audited this episode: docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md; all 17 files compared byte-for-byte to resources.zip | supplied prior session unknown |
 | 0 | done: docs/idea-forge/2026-12-21-torn-stubs-brief.md; independent approval and audit PASS; verified local bundle and exact kickoff | pinned request gpt-6.2-astra/xhigh; effective unobservable |
-| 1 | pending; neither spec nor plan exists | none dispatched |
+| 1 | spec and plan independently approved, six-task manifest and private draft committed, structural gate PASS, conformance audit pending | requested gpt-6.2-astra/xhigh; effective not attested |
 | 2 | pending; no build, gates or tests claimed | none dispatched |
 | 2.5 | not in private run list; recording and upload excluded | n/a |
 | 3 | closing not in private run list; no portal interaction or submission | n/a |
@@ -35,11 +35,11 @@ Lead/worker campaign request gpt-6.2-astra/xhigh. Effective session model and ef
 
 ## Next action
 
-Step 0 finished, independent approval and audit PASS. Hub to start the separate fresh Architect episode from P06-step0.bundle and current P06-ARCHITECT-KICKOFF.md when resourced; re-probe its actual local session. No Step 1 action in this episode.
+Step 0 finished. Current Episode 3 has accepted design, separately approved spec, reviewed plan and structural Stage 4 handoff. Wait for the fresh Step 1 audit and explicit hub Step 2 release. Inventory-only preflight and current build-session capability checks follow in Step 2; no task started here.
 
 ## Open blockers
 
-No person action requested or outward capability needed. Independent approval and corrected conformance audit have passed. Stack architecture is downstream.
+No person action requested or outward capability needed. Step 0 conformance is accepted. Current Step 1 waits only for its independent conformance verdict; Step 2 is still not released.
 
 ## Decisions
 
@@ -321,7 +321,7 @@ Started 2026-12-21T23:11:02Z, prior cumulative 2,117 seconds, 8,683 seconds rema
 - [x] Stage 1 ingest: canonical brief, kit, pack, owner scope and current local constraints confirmed in independent scoped ingestion return
 - [x] Stage 2: documented design alternatives and A–F approval before spec; separate independent written-spec approval now passed
 - [x] Stage 3 six-task local plan written only after exact spec signed off, complete prospective TDD and static self-review
-- [ ] Stage 4 reviewed plans, task manifest, exact conformance and submission draft/tollgate stack requirements
+- [x] Stage 4 independent plan review before manifest; exact projection, private submission draft and appended existing stack requirements revalidated; independent conformance audit pending
 
 ### Architect Decisions
 
@@ -353,3 +353,41 @@ Started 2026-12-21T23:11:02Z, prior cumulative 2,117 seconds, 8,683 seconds rema
 - Answer to architect’s corrected-plan question: Approved for Stage 4 handoff only, from fresh kit §4 re-review scoped patch c98909fe3a75c294b4ea48b5f026fdd377b1ebde17e76f7fa03765d54e0773a9. Exact plan SHA256 795b3cd473226746f6fea9f432daa5db619715abe52fbcbedbd033bbfcfea42e. Confirmed explicit root Requires, ordinary SDK destination exact byte extraction+assertion, full credit issuer validation and negative case, stable receipt input ordering in the emitted handler, and existing truly equivalent-shape swapped-success test. Source: first objective §4 findings then independent corrected-plan result and installed SDK source. One genuine plan correction round. Effective runtime model not attested, all prospective product gates remain unexecuted/pending. Architect may now project manifest and deliver private submission draft and stack rows without reopening the approved spec or plan.
 - Additional exact handoff kit reference prompts/INVOKE_ORCHESTRATOR.md SHA256 ca4b8ce8c3369aa37d77a37e672088254191e4002b17ae4a7638b55e749621dc.
 - Additional exact handoff kit reference prompts/INVOKE_GATE_CONCIERGE.md SHA256 f563fe1aada2ec28ec4f5fe56937b857e475659bfe9ae5d776506c05131e26cf.
+
+
+### Stage 4 delivery and checks, before independent conformance audit
+
+- Scoped architect role patch ca2bacfafa275ee2733e4706ade2f6d3873f1027180cd48dc15f4bb95ca26954 independently replayed and compared byte-for-byte: only docs/superpowers/manifest.json, docs/gates/submission-draft.md and docs/tollgate/2026-12-21-tollgate.md (appended stack requirements). Reviewed and corrected plan SHA256 795b3cd473226746f6fea9f432daa5db619715abe52fbcbedbd033bbfcfea42e and separately approved written spec 23fc198cc103f2c266488817322faa4f3a8edbde7d591a78284e3829a34a9083 remain unchanged.
+- Independent lead gate ran sealed validate-stage4.py on canonical repo: PASS; six pending native tasks with acyclic DAG, literal direct Provides/Requires and inline contracts, manifest byte-for-byte task scope/effect/effort/tier/gate/commit projection, no human-gated/product/public task. Manifest digest 841d92e78f7b60bff953738f31cf55ec4787480ea840a3d17bda4e3e39a891a8. No prospective gate executed. Verified exact files, Git scope and currently selected prerequisites independently.
+- Installed pinned ESM SDK exports real decoder functions; Node v24.24.0 strip, npm 11.21.3, local Git 2.56.1 Bash and sha256sum read-only proof. Cache index and exact retained 9676541d14184d3b805c1f62c235ca0d42a875aa635e442484fad597bf612b2f SDK source lock available to same shared-cloud executor. Cache-only package install/test not proven until Step 2, no TypeScript compiler or actual browser as a requirement, no unverified cross-runtime claim.
+- Internal event submission-format draft includes only verified published required facts and explicit future/parked field markers; never register, fetch forms, send, deploy or submit. Phase 2 is local only; GH-OPS none.
+- The next exact stock-derived P06-ORCHESTRATOR-KICKOFF.md SHA256 c744ea916a92f488a961b579d7217ce0e2be6e1283910673474ceea996a37921 is emitted for delivery, not dispatched. Stage 2 preflight, if authorized by hub, is inventory-only; no action for public gates and no Git push regardless of stock template wording. Gate-concierge kickoff/outward checks not sent here.
+- Authored Stage 1 spec's status/Next gate sentence is historical as submitted for written approval and deliberately not changed after digest approval. Current status is this runsheet, and all future build tasks remain pending.
+
+### Episode 3 active timetable (pre-audit)
+
+Started 2026-12-21T23:11:02Z UTC. Prior cumulative 2,117s; 8,683s remained at launch. Includes serial internal role waits. Each substantive authority, design, spec and plan question recorded above; no user messages. Final elapsed closes after the independent verdict.
+
+- 2026-12-21T23:11:02Z — architect-ingest · launched before authority check.
+- 2026-12-21T23:12:05Z — architecture authority · verified answer committed.
+- 2026-12-21T23:13:32Z — architect-ingest · returned.
+- 2026-12-21T23:13:56Z — architect-design · launched.
+- 2026-12-21T23:14:47Z — architect-design · returned.
+- 2026-12-21T23:15:16Z — design-approve · launched.
+- 2026-12-21T23:15:56Z — design-approve · returned CHANGES.
+- 2026-12-21T23:16:17Z — design correction dispatch · launched.
+- 2026-12-21T23:16:47Z — design correction · returned.
+- 2026-12-21T23:17:26Z — design-approve-r1 · returned APPROVE.
+- 2026-12-21T23:17:43Z — architect-spec · launched.
+- 2026-12-21T23:19:06Z — architect-spec · returned.
+- 2026-12-21T23:19:30Z — spec-review · launched.
+- 2026-12-21T23:20:13Z — spec-review · returned APPROVED.
+- 2026-12-21T23:20:41Z — architect-plan · launched.
+- 2026-12-21T23:24:40Z — architect-plan · returned.
+- 2026-12-21T23:24:58Z — plan-review · launched.
+- 2026-12-21T23:26:56Z — plan-review · returned ISSUES.
+- 2026-12-21T23:27:19Z — architect-plan-r1 · launched.
+- 2026-12-21T23:28:07Z — architect-plan-r1 · returned.
+- 2026-12-21T23:29:31Z — plan-review-r1 · returned APPROVED.
+- 2026-12-21T23:29:51Z — architect-stage4 · launched.
+- 2026-12-21T23:31:17Z — architect-stage4 · returned.
