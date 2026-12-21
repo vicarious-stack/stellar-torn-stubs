@@ -216,3 +216,45 @@ Calendar-fit call (after the brief was drafted, before Architect release): 9245s
 ### Selection approval loop
 
 - First independent approver returned CHANGES on one bounded requirement: Why it wins was three sentences after updating the panel Innovation objection; idea-forge/SKILL.md:212–216 allows one or two. No reselection or change of user, mechanism, test, scope or comparative result. Applied the exact reviewed two-sentence proposal. The lead gate now asserts the sentence limit in addition to headings. Prior version is preserved in incoming v1 and original return d6b7fe33713bd9850d371c7435e5adc35d5fa3a120fc76ef015d843d717b0258. Re-dispatching for independent approval, one correction round; a fresh independent conformance audit remains after approval.
+
+- Independent APPROVE on corrected brief SHA256 7403b3928626dc69c39b29f6bec92d1719ede387f21c81cac601a020e12cc868 at review main 9faf0c34a51de86652c10fcef5ca63f49ae0fd4c, unchanged exact Architect kickoff SHA256 abe625557d71c7d8d944678cf0ace80eb0e8ff8c5899bb75ea9bc5b52aeae9e1. Scoped patch verified SHA256 7b69b456c07ccc49ae43b8f5fd8e4fe891375a3e2936edea64c3e6957612f617. Corrected validator passes the exact artifact and rejects the original 3-sentence reason. This accepts the idea for private architecture only; audit pending.
+
+### Episode 2 active time before closing
+
+Started 2026-12-21T22:35:43Z after P05 scheduling pause, prior episode 126s. Serial reviewer wait is active time, no excluded wait in Episode 2. Chronological role timestamps below are observed on receipt or handoff; initial rich A/B attempts were superseded, archived, and not in the scored field. Timing end and total will be stamped only when all accepted conformance checks return.
+
+- 2026-12-21T22:35:43Z — P06 · boot resumed.
+- 2026-12-21T22:38:27Z — lens-a-sealed · launched (received shortly before stamp).
+- 2026-12-21T22:39:25Z — lens-a-sealed · returned.
+- 2026-12-21T22:39:25Z — lens-b-sealed · launched.
+- 2026-12-21T22:39:39Z — lens-b-sealed · verified authority Q/A.
+- 2026-12-21T22:40:46Z — lens-b-sealed · returned.
+- 2026-12-21T22:40:46Z — lens-c-sealed · launched.
+- 2026-12-21T22:41:25Z — lens-c-sealed · released on verified owner authorization.
+- 2026-12-21T22:42:29Z — lens-c-sealed · returned.
+- 2026-12-21T22:42:39Z — forge-merge · launched.
+- 2026-12-21T22:45:14Z — forge-merge · returned 22 distinct.
+- 2026-12-21T22:45:23Z — lens-c-extra · launched.
+- 2026-12-21T22:46:34Z — lens-c-extra · returned.
+- 2026-12-21T22:46:45Z — forge-merge-final · launched.
+- 2026-12-21T22:47:52Z — forge-merge-final · returned.
+- 2026-12-21T22:48:01Z — judge1 · launched.
+- 2026-12-21T22:50:05Z — judge1 · returned.
+- 2026-12-21T22:50:05Z — judge2 · launched.
+- 2026-12-21T22:51:52Z — judge2 · returned.
+- 2026-12-21T22:52:04Z — pairwise1 · launched.
+- 2026-12-21T22:52:43Z — pairwise1 · returned.
+- 2026-12-21T22:52:43Z — pairwise2 · launched.
+- 2026-12-21T22:53:19Z — pairwise2 · returned.
+- 2026-12-21T22:55:18Z — head-first · launched.
+- 2026-12-21T22:56:06Z — head-first · returned.
+- 2026-12-21T22:57:04Z — frame-draft · launched.
+- 2026-12-21T22:57:35Z — frame-draft · returned.
+- 2026-12-21T22:57:58Z — cold1 · launched.
+- 2026-12-21T22:58:10Z — cold1 · returned.
+- 2026-12-21T22:58:35Z — panel · launched.
+- 2026-12-21T22:59:04Z — panel · returned.
+- 2026-12-21T23:00:02Z — approve-step0 · launched.
+- 2026-12-21T23:00:48Z — approve-step0 · returned.
+- 2026-12-21T23:01:23Z — approve-step0-r1 · launched.
+- 2026-12-21T23:01:51Z — approve-step0-r1 · returned.
