@@ -35,7 +35,7 @@ Lead/worker campaign request gpt-6.2-astra/xhigh. Effective session model and ef
 
 ## Next action
 
-Step 0 finished. Current Episode 3 has accepted design, separately approved spec, reviewed plan and structural Stage 4 handoff. Episode 4 was explicitly released. Local Step 2 work and clean replay complete; awaiting independent implementation conformance audit before handing the private bundle and portable archive to the hub. No later outward step.
+Episode 4: six private build tasks and clean artifact verification are complete. A fresh independent auditor verifies conformance on the corrected local head; the lead then hands the private bundle and portable ZIP to the hub only on PASS. No later outward step.
 
 ## Open blockers
 
@@ -528,7 +528,7 @@ All six task subjects are present as real scoped commits and acceptance receipts
 - Clean complete clone and actual fresh offline installation (41 packages via sealed cache) then actual Node full suite 14/14, 0 failures. Scoped README literal R1 v1 and event How to run gate passed independently, separate. No extra typechecker/Chromium/browser/visual verification claims.
 - Actual project entrypoint produces identical standalone HTML bytes on repeated build. Executing the exact emitted script and inert payload in an independent offline Node DOM/event harness from the ordinary build, Held begins with 3 Pending. One actual Check handler yields A/Seat 01 invariant, B/C held, both complete assignments with B↔C seats. Fully resolved resets then yields all 3 unique; Invalid resets then holds all as pair mismatch, no payments/clearance/highlights/alternatives; return to Held resets all. This is genuine generated entrypoint via Node, not actual browser rendering, accessibility, or physical entry.
 - Genuine independent installed SDK check: trusted result and byte-distinct twin independently decode to ordinary txSuccess with the same three positional paymentSuccess arms. Changing the result only fails registered exact-pair verification specifically, not a generic decode or wrong-count rejection. No real ledger, payment or signing.
-- Verified exact portable ZIP by clean extraction, embedded SHA checks, actual delivered HTML controls all repeated, no package install needed to open HTML. Archive successfully reproduced byte-for-byte from two clean product clone runs; SHA256 8117a0f1d35bc8c094352b34d41e9bab9873e5973397800253dd66b1035; HTML SHA256 814f5b3ff152733a4d85696e89de5a249b452d434e89ad41e952005e947d2fa2. Private four-member archive only, with readme and offline-start instructions; source delivered separately as verified full local Git bundle.
+- Verified exact portable ZIP by clean extraction, embedded SHA checks, actual delivered HTML controls all repeated, no package install needed to open HTML. Archive successfully reproduced byte-for-byte from two clean product clone runs; SHA256 8117a0f1d35bc8c094352b34d41ebd41e9bab9873e5973397800253dd66b1035; HTML SHA256 814f5b3ff152733a4d85696e89de5a249b452d434e89ad41e952005e947d2fa2. Private four-member archive only, with readme and offline-start instructions; source delivered separately as verified full local Git bundle.
 - First system capture attempt finished the individual logged checks but the external tee log file opened before its directory existed and caused wrapper exit 1. Preserved the actual earlier individual logs and missing-directory evidence; precreated the authorized directory, then repeated the entire check from a new clean clone with no code, tests, gate, expected output or artifact changes. Resulting full wrapper exit 0 and identical portable archive. This procedural capture repair was not a task RED/GREEN failure or a replan.
 
 ### All nine orchestrator dispositions (headings copied verbatim)
@@ -577,3 +577,12 @@ Started 2026-12-21T23:40:16Z UTC after 3,789s prior active. Internal serial role
 - 2026-12-21T23:49:36Z — torn-stubs:6, dispatched, 696a9807bf7c7ee15632ac914f7dd08d55c0ea65fce02138cb9ed9b1ccd1ea87.
 - 2026-12-21T23:50:10Z — torn-stubs:6, worker returned DONE, f381fa54b01f3ede56eee435c09cf0bdfeba3239a11af5f41e1a6178f7b32d6b.
 - 2026-12-21T23:50:11Z — torn-stubs:6, lead accepted scoped RED/GREEN, f8b92eb2af58cca85aa524226ad26d51b8f61eed.
+
+### Step 2 conformance correction round 1
+
+- First fresh independent audit returned DEVIATIONS, exact scoped report patch SHA256 4a9e840f7df0afe6ac86fc8970597730110c4b4c2bb163461137daa273457845, audited build snapshot 85bc71c11fb651d642794c62685e3675800855ec. Its reported functional, transport, inventory, six-task and portable proof all checked out; this is not the final conformance verdict.
+- Decision: What has to change before fresh audit? → Only live guide metadata: the next live episode/owner and action, plus the transcribed archive digest. Source: exact independent audit D1/D2, guide/SKILL.md:64–66,218–222,303–317 and Lead Doctrine §0g. Corrected at 2026-12-21T23:54:43Z. Both original raw proofs and first exact issued audit bundle/report are preserved. Exact portable ZIP bytes and all product/README/lock/plan/spec/manifest/gates/results unchanged, no rerun needed and none counted as new proof.
+- Additional lead-only reading from original kit completed 2026-12-21T23:54:06Z, after the first audit was launched; date is not a historical boot claim. Three direct references are in conditional branches excluded under the lock (Orchestrator “When the build is green” tail and concierge Stage 4 faucet execution), so none was run, offered as authorized, or given to an executor. Member SHA256 values:
+- 4555d66c3100434ed68ae042ecce8c074973185ad5654fe4b9a8327eaaf9f6f1  demo-studio/SKILL.md
+- 144f3068a8b63ac4981688efad7ee77d6f10d2288da5bb0446f21c92a001679c  prompts/INVOKE_DEMO_STUDIO.md
+- 2d6b2e55134a9c8dd7a0c06597831635afdf1e7fb9930e3da9930e8d7121c090  references/faucets/README.md
