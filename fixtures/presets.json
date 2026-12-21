@@ -1,0 +1,119 @@
+{
+  "held": {
+    "evidenceId": "torn-stubs-v1",
+    "envelope": "AAAAAgAAAAABAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAASwAAAAAAAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAQAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgAAAAAAAAAAATEtAQAAAAAAAAABAAAAAAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAAAAAAAAAAABMS0CAAAAAAAAAAEAAAAAAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAAAAAAAAAAAExLQMAAAAAAAAAAA==",
+    "result": "AAAAAAAAASwAAAAAAAAAAwAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAA=",
+    "mapping": [
+      {
+        "paymentId": "P1",
+        "seat": "Seat 01"
+      },
+      {
+        "paymentId": "P2",
+        "seat": "Seat 02"
+      },
+      {
+        "paymentId": "P3",
+        "seat": "Seat 03"
+      }
+    ],
+    "stubs": [
+      {
+        "id": "A",
+        "destination": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "asset": "native",
+        "amount": "20000001"
+      },
+      {
+        "id": "B",
+        "destination": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "asset": "native",
+        "amount": null
+      },
+      {
+        "id": "C",
+        "destination": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "asset": "native",
+        "amount": null
+      }
+    ]
+  },
+  "resolved": {
+    "evidenceId": "torn-stubs-v1",
+    "envelope": "AAAAAgAAAAABAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAASwAAAAAAAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAQAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgAAAAAAAAAAATEtAQAAAAAAAAABAAAAAAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAAAAAAAAAAABMS0CAAAAAAAAAAEAAAAAAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAAAAAAAAAAAExLQMAAAAAAAAAAA==",
+    "result": "AAAAAAAAASwAAAAAAAAAAwAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAA=",
+    "mapping": [
+      {
+        "paymentId": "P1",
+        "seat": "Seat 01"
+      },
+      {
+        "paymentId": "P2",
+        "seat": "Seat 02"
+      },
+      {
+        "paymentId": "P3",
+        "seat": "Seat 03"
+      }
+    ],
+    "stubs": [
+      {
+        "id": "A",
+        "destination": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "asset": "native",
+        "amount": "20000001"
+      },
+      {
+        "id": "B",
+        "destination": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "asset": "native",
+        "amount": "20000002"
+      },
+      {
+        "id": "C",
+        "destination": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "asset": "native",
+        "amount": null
+      }
+    ]
+  },
+  "invalid": {
+    "evidenceId": "torn-stubs-v1",
+    "envelope": "AAAAAgAAAAABAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAASwAAAAAAAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAQAAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgAAAAAAAAAAATEtAQAAAAAAAAABAAAAAAICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAAAAAAAAAAABMS0CAAAAAAAAAAEAAAAAAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAAAAAAAAAAAExLQMAAAAAAAAAAA==",
+    "result": "AAAAAAAAAS0AAAAAAAAAAwAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAA=",
+    "mapping": [
+      {
+        "paymentId": "P1",
+        "seat": "Seat 01"
+      },
+      {
+        "paymentId": "P2",
+        "seat": "Seat 02"
+      },
+      {
+        "paymentId": "P3",
+        "seat": "Seat 03"
+      }
+    ],
+    "stubs": [
+      {
+        "id": "A",
+        "destination": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "asset": "native",
+        "amount": "20000001"
+      },
+      {
+        "id": "B",
+        "destination": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "asset": "native",
+        "amount": null
+      },
+      {
+        "id": "C",
+        "destination": "GABAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEAQCAIBAEJXA",
+        "asset": "native",
+        "amount": null
+      }
+    ]
+  }
+}
