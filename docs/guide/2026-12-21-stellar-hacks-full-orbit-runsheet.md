@@ -6,7 +6,7 @@ Stellar Hacks: Full Orbit · https://dorahacks.io/hackathon/stellar-hacks-full-o
 
 ## Project repo
 
-Pipeline-created projects/P06/repo on Dot cloud; local private Git main, no remote, no account owner/remote repository or rename yet. Locked contract: docs/autopilot/2026-12-21-campaign-contract.md. Canonical state is committed here, not in the kit checkout. Private transport: full Git bundle.
+Pipeline-created projects/P06/repo on Dot cloud; local private Git main, no remote, no account owner. Project alias upgraded to P06/torn-stubs and README description updated locally on selection. Locked contract: docs/autopilot/2026-12-21-campaign-contract.md. Canonical state is committed here, not in the kit checkout. Private transport: full Git bundle.
 
 ## Tollgate
 
@@ -25,7 +25,7 @@ Full pack reuse rather than extraction: five days old at boot and same event. Si
 | Step | Status / verified artifact | Seat settings |
 |---|---|---|
 | 0a | done by §10 full reuse, not newly run or audited this episode: docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md; all 17 files compared byte-for-byte to resources.zip | supplied prior session unknown |
-| 0 | pending; PAUSED immediately before Step 0; no kickoff, candidate, deck or brief | none dispatched |
+| 0 | working evidence: committed Torn Stubs brief; fresh approval and audit still pending before step acceptance | pinned request gpt-6.2-astra/xhigh; effective unobservable |
 | 1 | pending; neither spec nor plan exists | none dispatched |
 | 2 | pending; no build, gates or tests claimed | none dispatched |
 | 2.5 | not in private run list; recording and upload excluded | n/a |
@@ -35,11 +35,11 @@ Lead/worker campaign request gpt-6.2-astra/xhigh. Effective session model and ef
 
 ## Next action
 
-Hub owns the slot. Wait with zero workers and clock stopped until explicit release after P05's selection is accepted or P05 is terminal. Then independently check current P05 status, root exclusions and committed batons; refresh docs/idea-forge/prior-ideas.md with latest ledger before kickoff. Apply Step 0's complete kit and local tollgate session card. Do not treat a mere elapsed interval as release.
+Hub released P06 after P05 parked. Verify one selected committed brief and complete framing, then await independent Step 0 approval and fresh conformance audit. Only the hub can start the separate Architect episode after PASS.
 
 ## Open blockers
 
-Only the portfolio scheduling gate at this point. No person action requested; no authorized way or need to establish online or device capabilities. Stack still undecided.
+No person action requested or outward capability needed. Independent approval and conformance audit are still pending. Stack architecture is downstream.
 
 ## Decisions
 
@@ -152,10 +152,10 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 ### Stage checks
 
 - [x] Step 1 — canonical full pack, five kickoff inputs and supplemental prior art ready, no re-interrogation. Assumed TypeScript and official SDK (builder capability, not homeowner claim); no separate track.
-- [ ] Step 2 — divergence
-- [ ] Step 3 — convergence
-- [ ] Step 3.5 — framing
-- [ ] Step 4 — handoff
+- [x] Step 2 — divergence: 43 sealed source cards → 32 distinct originals plus two rewrites
+- [x] Step 3 — convergence: 32 blind rows, consensus and prior-art/comparison, pressure test; one selected
+- [x] Step 3.5 — framing: all five checks, cold-reader PASS round 1, independent four-criterion panel resolved/scoped/reported
+- [x] Step 4 — authored one brief, local slug/README and sealed Architect block; approval and audit still pending
 
 ## Step 0 Decisions (continued)
 
@@ -197,3 +197,18 @@ Hub released exclusive slot after P05 returned PARKED with no card. Repo main an
 - Cold-reader round 1 PASS (genuinely minimal bundle, no event/brief/comparison): named clerk and certain matches despite multiple assignments; independent after-state one highlighted clearance in the rehearsal, two held and visible swap; selected Open. SHA256 ef99e67f679e4fa9df6af5941cf9c1206d23ea85e329fab5c8ed2827b7b41475. No rewrite needed.
 - Additional exact feasibility check: unsigned synthetic XDR envelope decoded three operations with exact amounts 20000001/2/3 stroops, and a separate synthetic success XDR decoded three result entries; no live network, matchmaking implementation, pairing guarantee, or proof of paid ticket. Receipt evidence/forge/probe-selected-envelope.log; Node/SDK pinned.
 - Judge panel gets only clean draft, event criteria and prior sources, no point totals or comparative verdict sidecar. Panel response pending.
+
+
+### Step 3.5 panel objections, complete
+
+Fresh isolated panel returned four objections, all nonblockers, patch SHA256 5bf569f77740204c3e4be18dc491972c66805105f05bd00a94880706fe69ca59.
+
+- Working product → decoder proof does not run the promised decision step. Narrowed in Out of scope and reported as a known current gap. One-cleared/two-held visual remains an actual build target; do not pretend to have run it.
+- Innovation → forced matching is general. Why it wins now makes explicit the narrow ticketing workflow application versus Nuweb’s documented stable-identifier handling, not algorithm novelty.
+- Market fit → curated candidate completeness is not demonstrated at a real door. Scope explicitly denies real venue candidate coverage, guest data, deployment/adoption and inference from partial sets. Retain as a known validation weakness.
+- Code quality → independently decoded successful result can be swapped. Brief requires locking the known pair reproducibly and a substituted-success negative test. This is an architecture/build acceptance target, not a preexisting proof or on-chain attestation.
+
+### Step 4 baton
+
+Single brief: docs/idea-forge/2026-12-21-torn-stubs-brief.md, all ten required fields; exact local reverse gate to commit. Local alias P06/torn-stubs, private canonical main and no GH-OPS. The isolated exact emitted Architect handoff is P06-ARCHITECT-KICKOFF.md supplied with the complete verified bundle (no Stage 1 launch here). Approver and auditor get the same candidate/brief/command hashes; neither had touched the work.
+Calendar-fit call (after the brief was drafted, before Architect release): 9245s / 154m 5s of P06 active budget remain at 2026-12-21T22:59:32Z, event deadline 2026-12-29 20:00 UTC. One compact offline TypeScript/Node unit, pinned local SDK, one form/view for a bounded fixture, matching correctness and negative tests; no auth, deployment, filming, signing, source collection or external schedule. Estimate 30–40 min architecture/reviews + 55–70 min local build/test + 15–25 min closing audits = 100–135 min, fits the current active window with a buffer. Review this same locked scope again before build. Do not pre-plan or launch Step 1 in this episode.

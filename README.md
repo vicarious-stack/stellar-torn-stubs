@@ -1,3 +1,3 @@
-# Stellar Hacks: Full Orbit · P06
+# Torn Stubs: Match torn receipts without guessing
 
-Private local event workspace, built with the build-system pipeline.
+Private local Stellar Hacks: Full Orbit rehearsal workspace, built with the build-system pipeline. No product, deployment, or submission at the Step 0 handoff.
