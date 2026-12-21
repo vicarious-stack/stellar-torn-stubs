@@ -405,3 +405,45 @@ The actual first conformance report (patch SHA256 94179b0225f51480fa5236cfa7be8e
 Step 1 PASS. Audited exact clean main d6e109d5731e101cb661b05730bdfaaf1bbc71db. Fresh conformance patch SHA256 16de0ba412fa7fd1f0f1216a2c89453dd58ea371be55348568882358c0e1f0a5; this closing metadata commit does not change approved spec 23fc198cc103f2c266488817322faa4f3a8edbde7d591a78284e3829a34a9083, plan 795b3cd473226746f6fea9f432daa5db619715abe52fbcbedbd033bbfcfea42e, projected manifest 841d92e78f7b60bff953738f31cf55ec4787480ea840a3d17bda4e3e39a891a8, stack report or private submission draft. Exact unlaunched stock-derived Orchestrator kickoff SHA256 c744ea916a92f488a961b579d7217ce0e2be6e1283910673474ceea996a37921. No Gate concierge external action; only private inventory at Step 2 on separate hub release. First recheck current Node/npm/SDK/cache/lock (including retained sealed SDK lock source) and capabilities. Structural validation, prior genuine Step 0 SDK probes and actual Step 1 prerequisite probes are not product gate passes.
 
 Episode 3: 2026-12-21T23:11:02Z → 2026-12-21T23:38:54Z; 1672s active including all internal reviews, 3789s cumulative with earlier episodes; 7011s available under 10,800s cap. No excluded waits inside this episode. The genuine plan/design/authority deliberations are recorded above; there was one bounded A–F design correction and one bounded plan correction (three actual findings), and no written-spec correction. First audit deviations corrected in one round: exact belated lead-only Orchestrator skill read, and independent Architect intake replay physically restricted to eight exact role members plus the accepted Step 0 bundle. Topic of controls assigned, prior question/options/answer withheld; the worker independently reproduced the same consequential choice without altering frozen artifacts. No product, user, payments, wallet, network writes, recording, GitHub, deploy, live demo or submission. Clock pauses for handoff after closing commit.
+
+## Episode 4 · Step 2 authorized private build
+
+Active start 2026-12-21T23:40:16Z; prior cumulative 3,789 seconds; 7,011 seconds remain at release. Incoming clean full approved Stage 1 bundle at 48ca91de75574160ba07c5ce01302274d57bfd8f, exact stock-derived Orchestrator kickoff c744ea916a92f488a961b579d7217ce0e2be6e1283910673474ceea996a37921. Same original kit; no permission widened. Complete graph has six pending tasks, no affirmative human-gate allowance. Before tasks: Gate Concierge inventory-only, no permission or access to run any gate, then genuine fresh local stack/cache check.
+
+### Original-kit read receipt
+
+- b7c4db7ed2076b9d8cfd88803c926298cb6429aec07854a41fd93db3d58cfba3  README.md
+- 56b76d354963c7792e246a668f6002f5f534c352686f58730471c5508a27660a  references/roles.md
+- 5a37677d693187220dae5d1e85f11002572e54c135b026800250b12784c93521  references/conventions.md
+- 3bb0da2a5407724ea97a13122e53c2a9099f8d849dd1e14905c419da7392750d  references/repo-bootstrap.md
+- b8dfadd32572b7e5174c187064f9855304220f8813e62b71a38ca6c3028ea5ad  references/campaign-contract.md
+- fa98367a3acac5eae7fbdf3304482327a4b9161e15b10a085dd75d6524700f21  references/tollgate.md
+- 182a5ed58f12d4216972861461afb886c73da694365be65d30b6751e1522ff2c  references/model-routing.md
+- 5a1fb952de6228aad9d3361e103845c23f641088cae0e699f048619534abdac0  guide/SKILL.md
+- 257b91f891ca7085d780b3f52d55c6f7d331315e40b0504c7b353ac55616f022  autopilot/SKILL.md
+- 33dfe6db6f4e847d347377847a4584bc7457a434f2401dfef3abdb7c2f5bbc83  orchestrator/SKILL.md
+- ca4b8ce8c3369aa37d77a37e672088254191e4002b17ae4a7638b55e749621dc  prompts/INVOKE_ORCHESTRATOR.md
+- f563fe1aada2ec28ec4f5fe56937b857e475659bfe9ae5d776506c05131e26cf  prompts/INVOKE_GATE_CONCIERGE.md
+- 79329473572911321a792738c24549657e6131ccbc38c649288c99572dc21b53  gate-concierge/SKILL.md
+- 2e659e3f400b082d2710186728d1c0f44270bc0c06e2f1ed3f2d4803ca9bd01d  executor/SKILL.md
+- cb45abb37fa81e9b1cab0ef3ab84f5d4a1061a498d1e2916f6160d594497c4f6  mastermind/SKILL.md
+- 7dc8b2da37ddfbcf7cafc88a426d25470e27bc2ae3bb657a7d2a1c7517820a91  references/task-contract.md
+- afd81ab910cd86e0d828ce565f8ded6c678a512f383fcf2682dddbaa71e5dee5  references/readme-schemas.md
+
+### Orchestrator headings (verbatim)
+
+- # Orchestrator — the in-session build driver
+- ## What this is
+- ## Boot (before any task)
+- ## The build loop
+- ## When a task fails (you are the mastermind now)
+- ## Mid-build regeneration
+- ## When the build is green (the hand-off you owe the user)
+- ## Parallelism (optional)
+- ## What you do NOT need in this mode
+- ## Boundaries
+
+### Current Step 2 decisions
+
+- Which episode is authorized? → Step 2 local only, six exact already-approved tasks and only inventory before it. Source: direct hub Episode 4 and private lock, 3h project cap. No real admission, payment, network activity, deployment, public release, or recording.
+- How to scope isolated workers? → Physically allowlisted kit slices per references/roles.md; do not hand supervisor map/multi-seat roles to executors. Canonical HEAD bundle for task material and allowed project data, strict sealed task-specific checkout/patch. Each requested role gpt-6.2-astra/xhigh, effective unobservable.
