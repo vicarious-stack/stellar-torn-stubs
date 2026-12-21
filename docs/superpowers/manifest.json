@@ -1,0 +1,226 @@
+{
+  "project": "Torn Stubs",
+  "spec": "docs/superpowers/specs/2026-12-21-torn-stubs-design.md",
+  "subsystems": [
+    "torn-stubs"
+  ],
+  "tasks": [
+    {
+      "id": "torn-stubs:1",
+      "subsystem": "torn-stubs",
+      "title": "Establish the exact offline runtime",
+      "plan": "docs/superpowers/plans/2026-12-21-torn-stubs.md",
+      "depends_on": [],
+      "effort": "medium",
+      "files": {
+        "create": [
+          "package.json",
+          "package-lock.json",
+          "tsconfig.json",
+          "tools/offline.mjs",
+          "tools/offline-user.npmrc",
+          "tools/offline-global.npmrc"
+        ],
+        "modify": [
+          ".gitignore"
+        ],
+        "test": [
+          "test/runtime.test.mjs"
+        ]
+      },
+      "provides": [
+        "node tools/offline.mjs <cache-dir> -> npm-ci-offline"
+      ],
+      "requires": [],
+      "gate": {
+        "run": "node tools/offline.mjs /workspace/shared/stellar-queue-9697c6fd/toolchain/npm-cache && node --test test/runtime.test.mjs",
+        "expect": "PASS, one test; Node native strip and the on-disk SDK pin verified. If offline cache cannot reproduce it, return the exact bootstrap error; no network retry."
+      },
+      "commit": "build: pin the private offline Torn Stubs runtime",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "standard"
+    },
+    {
+      "id": "torn-stubs:2",
+      "subsystem": "torn-stubs",
+      "title": "Compute agreement across all complete assignments",
+      "plan": "docs/superpowers/plans/2026-12-21-torn-stubs.md",
+      "depends_on": [],
+      "effort": "high",
+      "files": {
+        "create": [
+          "src/match.mjs"
+        ],
+        "modify": [],
+        "test": [
+          "test/match.test.mjs"
+        ]
+      },
+      "provides": [
+        "match(stubs, payments) -> {kind, assignments, clear}"
+      ],
+      "requires": [],
+      "gate": {
+        "run": "node --test test/match.test.mjs",
+        "expect": "PASS, four tests."
+      },
+      "commit": "feat: find invariant pairs across complete receipt assignments",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "standard"
+    },
+    {
+      "id": "torn-stubs:3",
+      "subsystem": "torn-stubs",
+      "title": "Generate the curated local XDR snapshots",
+      "plan": "docs/superpowers/plans/2026-12-21-torn-stubs.md",
+      "depends_on": [
+        "torn-stubs:1"
+      ],
+      "effort": "high",
+      "files": {
+        "create": [
+          "src/fixture-source.ts",
+          "tools/write-fixtures.ts",
+          "fixtures/registry.json",
+          "fixtures/presets.json"
+        ],
+        "modify": [],
+        "test": [
+          "test/fixtures.test.ts"
+        ]
+      },
+      "provides": [
+        "fixtures/registry.json -> single {evidenceId, envelope, result, mapping}",
+        "fixtures/presets.json -> {held, resolved, invalid}"
+      ],
+      "requires": [
+        "node tools/offline.mjs <cache-dir> -> npm-ci-offline"
+      ],
+      "gate": {
+        "run": "node tools/offline.mjs /workspace/shared/stellar-queue-9697c6fd/toolchain/npm-cache && node --test test/fixtures.test.ts",
+        "expect": "PASS, one test; the snapshots match the reproduced bytes and the two successful result candidates differ."
+      },
+      "commit": "feat: bundle deterministic unsigned XDR rehearsal fixtures",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "standard"
+    },
+    {
+      "id": "torn-stubs:4",
+      "subsystem": "torn-stubs",
+      "title": "Require the exact known pair before exposing payments",
+      "plan": "docs/superpowers/plans/2026-12-21-torn-stubs.md",
+      "depends_on": [
+        "torn-stubs:1",
+        "torn-stubs:3"
+      ],
+      "effort": "xhigh",
+      "files": {
+        "create": [
+          "src/evidence.ts"
+        ],
+        "modify": [],
+        "test": [
+          "test/evidence.test.ts"
+        ]
+      },
+      "provides": [
+        "loadPresets() -> {held, resolved, invalid}",
+        "validateFixture(candidate, registry) -> {kind, stubs, payments|reason}",
+        "checkSuccessResult(encoded) -> boolean"
+      ],
+      "requires": [
+        "node tools/offline.mjs <cache-dir> -> npm-ci-offline",
+        "fixtures/registry.json -> single {evidenceId, envelope, result, mapping}",
+        "fixtures/presets.json -> {held, resolved, invalid}"
+      ],
+      "gate": {
+        "run": "node tools/offline.mjs /workspace/shared/stellar-queue-9697c6fd/toolchain/npm-cache && node --test test/evidence.test.ts",
+        "expect": "PASS, four tests; exact normalized destination and malformed credit issuer checked, byte-distinct shape-valid result rejected for exact-pair mismatch, readiness achieved only by trusted pairing, no invalid candidate carries actionable payments."
+      },
+      "commit": "feat: validate the offline known XDR pair before matching",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "top"
+    },
+    {
+      "id": "torn-stubs:5",
+      "subsystem": "torn-stubs",
+      "title": "Assemble the offline page and verify real click behavior",
+      "plan": "docs/superpowers/plans/2026-12-21-torn-stubs.md",
+      "depends_on": [
+        "torn-stubs:1",
+        "torn-stubs:2",
+        "torn-stubs:4"
+      ],
+      "effort": "high",
+      "files": {
+        "create": [
+          "src/build.ts",
+          "src/controller.js"
+        ],
+        "modify": [],
+        "test": [
+          "test/demo.test.mjs"
+        ]
+      },
+      "provides": [
+        "node src/build.ts -> standalone HTML on stdout"
+      ],
+      "requires": [
+        "node tools/offline.mjs <cache-dir> -> npm-ci-offline",
+        "match(stubs, payments) -> {kind, assignments, clear}",
+        "loadPresets() -> {held, resolved, invalid}"
+      ],
+      "gate": {
+        "run": "node tools/offline.mjs /workspace/shared/stellar-queue-9697c6fd/toolchain/npm-cache && node --test test/demo.test.mjs",
+        "expect": "PASS, four tests, including first-click Held, both controls, resets, stable receipt display before and after Check, and a data-change check driving the exact emitted handler."
+      },
+      "commit": "feat: assemble and exercise the standalone Torn Stubs rehearsal",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "top"
+    },
+    {
+      "id": "torn-stubs:6",
+      "subsystem": "torn-stubs",
+      "title": "Explain and reproduce the private one-click rehearsal",
+      "plan": "docs/superpowers/plans/2026-12-21-torn-stubs.md",
+      "depends_on": [
+        "torn-stubs:1",
+        "torn-stubs:5"
+      ],
+      "effort": "medium",
+      "files": {
+        "create": [],
+        "modify": [
+          "README.md"
+        ],
+        "test": []
+      },
+      "provides": [
+        "README.md -> R1-web-app v1 + event-overlay"
+      ],
+      "requires": [
+        "node tools/offline.mjs <cache-dir> -> npm-ci-offline",
+        "node src/build.ts -> standalone HTML on stdout"
+      ],
+      "gate": {
+        "run": "node -e 'const lines=require(\"node:fs\").readFileSync(\"README.md\",\"utf8\").split(/\\r?\\n/);const mark=String.fromCharCode(96).repeat(3);const want=[\"# Torn Stubs\",\"## Demo\",\"## What it does\",\"## Quickstart\",\"## Built at Stellar Hacks: Full Orbit\",\"## How it works\",\"## Tech stack\",\"## Run locally\",\"## How to run\",\"## Roadmap\",\"## License\"];let fenced=false;const got=lines.filter(line=>{if(line.startsWith(mark)){fenced=!fenced;return false}return !fenced&&/^#{1,2} /.test(line)});const ok=lines[0]===\"<!-- readme-schema: R1-web-app v1 + event-overlay -->\"&&JSON.stringify(got)===JSON.stringify(want);console.log(ok?\"PASS\":\"FAIL\");if(!ok)process.exitCode=1'",
+        "expect": "PASS."
+      },
+      "commit": "docs: explain the private offline Torn Stubs rehearsal",
+      "human_gate": false,
+      "allow_empty": false,
+      "status": "pending",
+      "model_tier": "standard"
+    }
+  ]
+}
