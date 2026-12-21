@@ -510,3 +510,13 @@ GATE: ℹ pass 4
 ℹ fail 0
 ```
 Independently recreated RED from accepted dependency base with prospective test files only (SHA256 a94b5f2213f9f697b124395cf10d212f91f925b8c64fd8b6549a23b0d0e3ff14), then actual exact GREEN (SHA256 ebd9eaaea6c9b86b55badeab9edc4f21c575873a0b5e9b773b4787e8c77e74a2) from scoped worker payload on the clean current acceptance candidate. Correct expected RED cause and planned passing count/return code, approved content and same byte hashes on canonical staged commit; lead-owned format-patch SHA256 0b4de5f25fcb46daef7a4c335706b91f17779aa7a01537e4e523adf2280ffc84, complete acceptance bundle SHA256 25a40d041abe739b776a6c951fb96e49cb1313b6877956771a1134b86f0bafa6. Exact Files scope: src/build.ts, src/controller.js, test/demo.test.mjs. Full receipt step2/proof/task5/receipt.json. No output claimed beyond actual gates.
+
+### Step 2 torn-stubs:6 — exact scoped acceptance
+
+Dispatched 2026-12-21T23:49:36Z; lead acceptance 2026-12-21T23:50:11Z · issued prompt SHA256 696a9807bf7c7ee15632ac914f7dd08d55c0ea65fce02138cb9ed9b1ccd1ea87 · dispatch main c05fdcd235270c2070568a395e67baf90fbf492b, issued bundle SHA256 a9227415a29ecada2917778e6dfac908f90d0b603ccd1b8e27ee911393db987a · canonical precommit c05fdcd235270c2070568a395e67baf90fbf492b and exact planned subject “docs: explain the private offline Torn Stubs rehearsal” at f8b92eb2af58cca85aa524226ad26d51b8f61eed. Requested gpt-6.2-astra/xhigh; effective unobservable. Raw worker diff SHA256 f381fa54b01f3ede56eee435c09cf0bdfeba3239a11af5f41e1a6178f7b32d6b; actual unedited RESULT bytes SHA256 1ec98a05fa305f023b13661ea95c62467a57a9add6ce430a2758d3e2c2a0597f.
+```
+RESULT: DONE
+FILES: README.md
+GATE: PASS
+```
+Independently recreated RED from accepted dependency base with prospective test files only (SHA256 4f8e9e45f8a9e1843b81eaf3bdf52a6b778d415d23bf985774a9d34a43f69bd5), then actual exact GREEN (SHA256 c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431) from scoped worker payload on the clean current acceptance candidate. Correct expected RED cause and planned passing count/return code, approved content and same byte hashes on canonical staged commit; lead-owned format-patch SHA256 28b4c58da6cdc979872e2adbd5059449a471f23c3d2b452c1e48769df8101e7d, complete acceptance bundle SHA256 f2e81af3750e0e0344f44d45309ce187612d84d301896395c2f4c9789f44ce44. Exact Files scope: README.md. Full receipt step2/proof/task6/receipt.json. No output claimed beyond actual gates.
