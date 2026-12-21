@@ -112,3 +112,47 @@ Historical, not outstanding private action: public GitHub/public repo, wallet se
 ## Timing
 
 Episode 1 boot: 2026-12-21T22:08:10Z → 2026-12-21T22:10:16Z; 126s active. Cumulative 126s of 10,800s; remaining 10674s. No worker time, retries or internal waits. Clock paused at the boundary before Step 0 for P05-exclusive scheduling; all subsequent wait time excluded.
+
+## Step 0 Episode 2 receipt
+
+Hub released exclusive slot after P05 returned PARKED with no card. Repo main and complete boot bundle verified; fresh root IDEAS snapshot byte-compared (no P05 entry to append). Stage kickoff inputs pre-supplied; confirm-and-proceed. Announced internally: “I’m using the idea-forge skill to take you from a blank start to one scoped, shippable hackathon brief.”
+
+### Read receipt: original ZIP paths and SHA-256
+
+- b7c4db7ed2076b9d8cfd88803c926298cb6429aec07854a41fd93db3d58cfba3  README.md
+- 56b76d354963c7792e246a668f6002f5f534c352686f58730471c5508a27660a  references/roles.md
+- 5a37677d693187220dae5d1e85f11002572e54c135b026800250b12784c93521  references/conventions.md
+- 3bb0da2a5407724ea97a13122e53c2a9099f8d849dd1e14905c419da7392750d  references/repo-bootstrap.md
+- b8dfadd32572b7e5174c187064f9855304220f8813e62b71a38ca6c3028ea5ad  references/campaign-contract.md
+- fa98367a3acac5eae7fbdf3304482327a4b9161e15b10a085dd75d6524700f21  references/tollgate.md
+- 182a5ed58f12d4216972861461afb886c73da694365be65d30b6751e1522ff2c  references/model-routing.md
+- 5a1fb952de6228aad9d3361e103845c23f641088cae0e699f048619534abdac0  guide/SKILL.md
+- 257b91f891ca7085d780b3f52d55c6f7d331315e40b0504c7b353ac55616f022  autopilot/SKILL.md
+- 3320984f9b301b589df3cdfacbe6c823604ddbd7b22d370625115d8278572e8d  idea-forge/SKILL.md
+- e097a79e60273344d68b10de8f9811cbfd082df22f41303f9914dd2caebc7a25  prompts/INVOKE_IDEA_FORGE.md
+- cd4b53fac590cd23fcdfb1e93c85c2718d4ad96db170e2cbd8377c799194cbb1  references/web3-seed-pack.md
+- d713cd8e6d2303cdd91fb0ff4440d540de7183459f3ef288b5a48f324fdc996d  references/idea-forge-diverge.md
+- ed8527d235a29470b8a555cdd5a8d5a7606c52ccfc212c08c31f783a8813072d  references/idea-forge-cliches.md
+- b3d523f05d0ad9664948e2eac7d8cdbe97a6997f7aa6520f1d23000f459f8a71  references/ideation-rubric.md
+- 46c0691dc34734b0c33bb4b2e81b09042b2e60fa204ad9ba378a6a3e467fcc1b  references/idea-forge-framing.md
+
+### Step headings, copied verbatim
+
+- # Idea Forge — Step 0: blank start → one scoped hackathon brief
+- ## What this is
+- ## The one output
+- ## Step 1 — Elicit the inputs (before generating anything)
+- ## Step 2 — Diverge (quantity and variety first, no filtering)
+- ## Step 3 — Converge on the external rubric (never on preference)
+- ## Step 3.5 — Framing pass (before writing the brief)
+- ## Step 4 — Commit to one brief and hand off to the architect
+- ## Hard guardrails
+- ## When NOT to use this skill
+
+### Stage checks
+
+- [x] Step 1 — canonical full pack, five kickoff inputs and supplemental prior art ready, no re-interrogation. Assumed TypeScript and official SDK (builder capability, not homeowner claim); no separate track.
+- [ ] Step 2 — divergence
+- [ ] Step 3 — convergence
+- [ ] Step 3.5 — framing
+- [ ] Step 4 — handoff
