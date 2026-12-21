@@ -7,6 +7,8 @@
 
 I'm using the writing-plans skill to create the implementation plan. Approved spec SHA-256 `23fc198cc103f2c266488817322faa4f3a8edbde7d591a78284e3829a34a9083` on dispatch base `2aec40898d47378f7df716bb5743bcb5b3bd72fb`. Stage 3 issuance `f2f66e294271f83bead9e4947ebf631cc6cc9aeed8ab0ea2bc0af57e3558434b`; ten sealed inputs matched. Effective seat model/effort is not exposed. The source pack sets the open pool/deadline; the private lock overrides all public/deploy gates and the kit's stock handoff. No execution or test result is claimed here.
 
+**Revision 1:** Correction-only issuance `23e145a88bd27b5a7977edd48de63d618fbab16706e95e5011d537c80cab7981` (all eight sealed inputs verified), base `c274820a1171b0323fe28c1e76cdb905dd76b9ec`. The independent finding receipt `435dcaef4a00f336d1f5de56f4bc5e52ef5dd04da26e1fe3cd8a82a91dba897c` reviewed prior plan SHA-256 `8261712311bd8ff97c6058d3628ff878622d8ae537dc9a3b08080b1ee47073ce`. This revision fixes pinned-SDK destination bytes, validates credit issuers, and renders stable receipt order; it also declares both roots' empty Requires sets. Design, six tasks, and quoted scopes are unchanged. Nothing in the plan was executed; independent re-review precedes any manifest.
+
 **File map:** Task 1 pins and prepares the private runtime. Task 2 supplies the shared decision engine. Tasks 3–4 supply deterministic committed snapshots and the SDK evidence adapter. Task 5 produces and exercises the stand-alone page. Task 6 covers reproduction and review limits. Each prospective command runs at repository root; no key, deploy, money, browser installation, network or user action is a task.
 
 ---
@@ -26,6 +28,7 @@ I'm using the writing-plans skill to create the implementation plan. Approved sp
 **Effort:** medium
 **Model tier:** standard
 **Provides:** `node tools/offline.mjs <cache-dir> -> npm-ci-offline`
+**Requires:**
 
 - [ ] **Step 1: Write the failing runtime configuration test.** Create `test/runtime.test.mjs`.
 
@@ -146,6 +149,7 @@ process.exit(ran.status ?? 2);
 **Effort:** high
 **Model tier:** standard
 **Provides:** `match(stubs, payments) -> {kind, assignments, clear}`
+**Requires:**
 
 - [ ] **Step 1: Write the failing matcher tests.** Create `test/match.test.mjs`.
 
@@ -418,14 +422,26 @@ test('the real ordinary and substituted results pass the same result-only shape 
   const accepted = validateFixture(held,registry);
   assert.equal(accepted.kind,'ready');
   if (accepted.kind !== 'ready') assert.fail('known pair not accepted');
-  assert.deepEqual(accepted.payments.map(p => [p.id,p.seat,p.asset,p.amount]), [
-    ['P1','Seat 01','native','20000001'],['P2','Seat 02','native','20000002'],
-    ['P3','Seat 03','native','20000003']
+  const expectedDestination = StrKey.encodeEd25519PublicKey(Buffer.alloc(32,2));
+  assert.ok(held.stubs.every((s:{destination:string}) => s.destination === expectedDestination));
+  assert.deepEqual(accepted.payments.map(p => [p.id,p.seat,p.destination,p.asset,p.amount]), [
+    ['P1','Seat 01',expectedDestination,'native','20000001'],
+    ['P2','Seat 02',expectedDestination,'native','20000002'],
+    ['P3','Seat 03',expectedDestination,'native','20000003']
   ]);
   const rejected = validateFixture({...held,result:invalid.result},registry);
   assert.deepEqual(rejected,{kind:'invalid',stubs:held.stubs,reason:'pair-mismatch'});
   assert.deepEqual(loadPresets().invalid,rejected);
   assert.equal(loadPresets().resolved.kind,'ready');
+});
+test('a shape-valid credit tag with a malformed issuer passes no actionable rows', () => {
+  const good = held.stubs[0].destination;
+  assert.equal(StrKey.isValidEd25519PublicKey(good),true);
+  const malformed = good.slice(0,-1)+(good.endsWith('A') ? 'B' : 'A');
+  assert.match(malformed,/^G[A-Z2-7]{55}$/);
+  assert.equal(StrKey.isValidEd25519PublicKey(malformed),false);
+  const candidate = {...held,stubs:[{...held.stubs[0],asset:'credit:USD:'+malformed},...held.stubs.slice(1)]};
+  assert.deepEqual(validateFixture(candidate,registry),{kind:'invalid',stubs:[],reason:'incomplete'});
 });
 test('wrong result type, count, inner operation, or payment code is not a result-only success', () => {
   const ok = xdr.OperationResult.opInner(xdr.OperationResultTr.payment(xdr.PaymentResult.paymentSuccess()));
@@ -502,7 +518,10 @@ function integer(value:unknown): value is string {
   return typeof value === 'string' && /^[1-9][0-9]*$/.test(value);
 }
 function taggedAsset(value:unknown): value is string {
-  return typeof value === 'string' && (value === 'native' || /^credit:[A-Za-z0-9]{1,12}:G[A-Z2-7]{55}$/.test(value));
+  if (typeof value !== 'string') return false;
+  if (value === 'native') return true;
+  const credit = /^credit:[A-Za-z0-9]{1,12}:(G[A-Z2-7]{55})$/.exec(value);
+  return credit !== null && publicDestination(credit[1]);
 }
 function publicDestination(value:unknown): value is string {
   return typeof value === 'string' && StrKey.isValidEd25519PublicKey(value);
@@ -562,7 +581,7 @@ function paymentRows(encoded:unknown, mapping:Mapping[]): Payment[] | undefined 
       if (op.body.type !== 'payment') return undefined;
       const p = op.body.paymentOp;
       if (p.destination.type !== 'keyTypeEd25519') return undefined;
-      const destination = StrKey.encodeEd25519PublicKey(p.destination.ed25519);
+      const destination = StrKey.encodeEd25519PublicKey(p.destination.ed25519.toBytes());
       const asset = Asset.fromOperation(p.asset);
       const identity = asset.isNative() ? 'native' : 'credit:'+asset.getCode()+':'+asset.getIssuer();
       const amount = p.amount.toString();
@@ -607,7 +626,7 @@ export function loadPresets(): Record<'held'|'resolved'|'invalid',View> {
 
 - [ ] **Step 4: Run to confirm green.**
   Run: `node tools/offline.mjs /workspace/shared/stellar-queue-9697c6fd/toolchain/npm-cache && node --test test/evidence.test.ts`
-  Expected: PASS, three tests; byte-distinct shape-valid result rejected for exact-pair mismatch, readiness achieved only by trusted pairing, no invalid candidate carries actionable payments.
+  Expected: PASS, four tests; exact normalized destination and malformed credit issuer checked, byte-distinct shape-valid result rejected for exact-pair mismatch, readiness achieved only by trusted pairing, no invalid candidate carries actionable payments.
 
 - [ ] **Step 5: Commit (kernel-performed — no agent runs this).** The orchestrator reruns the gate and scopes the commit.
   Message: `feat: validate the offline known XDR pair before matching`
@@ -702,6 +721,16 @@ test('bundled controls clear or hold and selecting any case resets the prior vie
   select('held');
   assert.match(doc.receipt.text(),/A .*Pending\nB .*Pending\nC .*Pending/);
 });
+test('the emitted page displays receipt IDs in stable order before and after Check', () => {
+  const doc = page(parsed => { parsed.held.stubs.reverse(); });
+  const ids = () => doc.receipt.children.map(row => row.text().split(' · ')[0]);
+  assert.deepEqual(ids(),['A','B','C']);
+  assert.ok(doc.receipt.children.every(row => row.text().endsWith('Pending')));
+  doc.check.fire('click');
+  assert.deepEqual(ids(),['A','B','C']);
+  assert.match(doc.receipt.children[0].text(),/Clear for admission in this rehearsal only/);
+  assert.ok(doc.receipt.children.slice(1).every(row => row.text().endsWith('On hold')));
+});
 test('exact emitted click handler reacts to a different surviving amount, not precomputed answers', () => {
   const doc = page(parsed => { parsed.held.stubs[1].amount='20000003'; });
   doc.check.fire('click');
@@ -751,7 +780,8 @@ function render(checking) {
   const decision = checking && current.kind === 'ready' ? match(current.stubs,ops) : undefined;
   const clear = new Map(decision?.clear.map(p => [p.stubId,p.paymentId]));
   const highlighted = new Set(clear.values());
-  for (const s of current.stubs) {
+  const orderedStubs = [...current.stubs].sort((a,b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+  for (const s of orderedStubs) {
     const known = s.amount === null ? 'amount torn away' : s.amount+' stroops';
     const status = !checking ? 'Pending' : clear.has(s.id) ?
       'Clear for admission in this rehearsal only · '+seatOf.get(clear.get(s.id)) : 'On hold';
@@ -827,7 +857,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
 
 - [ ] **Step 5: Run to confirm green.** This is not a browser test. The authorized environment had no runnable Chromium and no real browser interaction or layout/accessibility proof.
   Run: `node tools/offline.mjs /workspace/shared/stellar-queue-9697c6fd/toolchain/npm-cache && node --test test/demo.test.mjs`
-  Expected: PASS, three tests, including first-click Held, both controls, resets, and a data-change check driving the exact emitted handler.
+  Expected: PASS, four tests, including first-click Held, both controls, resets, stable receipt display before and after Check, and a data-change check driving the exact emitted handler.
 
 - [ ] **Step 6: Commit (kernel-performed — no agent runs this).** The orchestrator reruns the gate and scopes the commit.
   Message: `feat: assemble and exercise the standalone Torn Stubs rehearsal`
