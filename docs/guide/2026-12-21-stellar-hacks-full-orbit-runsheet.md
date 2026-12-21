@@ -319,7 +319,7 @@ Started 2026-12-21T23:11:02Z, prior cumulative 2,117 seconds, 8,683 seconds rema
 ### Architect stages
 
 - [x] Stage 1 ingest: canonical brief, kit, pack, owner scope and current local constraints confirmed in independent scoped ingestion return
-- [ ] Stage 2 brainstorm, design approval before spec, then written-spec approval
+- [x] Stage 2: documented design alternatives and A–F approval before spec; separate independent written-spec approval now passed
 - [ ] Stage 3 plans only after spec sign-off
 - [ ] Stage 4 reviewed plans, task manifest, exact conformance and submission draft/tollgate stack requirements
 
@@ -341,3 +341,5 @@ Started 2026-12-21T23:11:02Z, prior cumulative 2,117 seconds, 8,683 seconds rema
 - Corrected-gate question: Does the independent reviewer approve corrected Section E so the Architect can write the spec? → APPROVE A–F on the exact corrected design; both independently shape-equivalent successful result blobs must pass, and substitution alone must produce the pair-mismatch hold. Source: actual scoped independent review patch 172b9830579613401475d238e1ed76dd379c8041011bcd303dd67fc3df63d68d, checked against its sealed review base and the candidate brief. One correction loop, no scope change. Section gate approval now authorizes only the written spec; no plans unless a separate independent review of the committed spec approves it.
 
 - Written spec return d9de2da182a72f472ea2c8279678d63f5dc53b95695f75e9a8bcf840cc888e3b (role commit 72c7ce0da23846b4d79d6bbf8cc09cc7647d073a), independently replayed as exactly one spec document. Same bytes committed on canonical main ae1193243fbe6d38595d46c5f13952dc7e8a9d54 with canonical committer. Author reports complete self-review (placeholders, internal consistency, scope, ambiguity), no planning. Actual question: Does the independent reviewer approve the exact written spec for planning, or are corrections needed? → Separate written-spec reviewer routed on the sealed same spec; no approval presumed. Source: Stage 2 and vendor brainstorming written-spec hard gate. Distinct from design presentation review.
+
+- Answer to actual written-spec question: Approved for planning from exact canonical spec SHA256 23fc198cc103f2c266488817322faa4f3a8edbde7d591a78284e3829a34a9083. A separate reviewer performed the pinned written-spec completeness/consistency/clarity/scope/YAGNI check beyond initial design gate; verified one-file review patch f0c345b780fc165cb5b19c5b2ae8ee5c9493c750203f29ccaa27d0d9f0e03d0c. Source: sealed written-spec review and original architect Stage 2 / vendor spec review; no product test. Stage 3 may now author the one Markdown plan and then stop before manifest pending independent plan-review gate.
