@@ -10,7 +10,7 @@ Pipeline-created projects/P06/repo on Dot cloud; local private Git main, no remo
 
 ## Tollgate
 
-docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete, independently approved and audit PASS (local only); 1 architecture artifacts structurally verified, independent audit pending; 2 BLOCKED pending Step 1 audit, fresh-session stack checks and build release; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
+docs/tollgate/2026-12-21-tollgate.md · 0a CLEAR by same-event reuse; 0 complete, independently approved and audit PASS (local only); 1 accepted and audited local only; 2 ready for explicit hub release, fresh session tollgate, and inventory-only preflight; 2.5/3 closing N-A. Outward capabilities not certified. Rows 17–18 remain unverified/FAIL and degraded; local isolated role shell/patch work verified, actual model and browser grants not verified.
 
 ## Goal
 
@@ -26,7 +26,7 @@ Full pack reuse rather than extraction: five days old at boot and same event. Si
 |---|---|---|
 | 0a | done by §10 full reuse, not newly run or audited this episode: docs/resources/2026-12-16-stellar-hacks-full-orbit/INDEX.md; all 17 files compared byte-for-byte to resources.zip | supplied prior session unknown |
 | 0 | done: docs/idea-forge/2026-12-21-torn-stubs-brief.md; independent approval and audit PASS; verified local bundle and exact kickoff | pinned request gpt-6.2-astra/xhigh; effective unobservable |
-| 1 | spec and plan independently approved, six-task manifest and private draft committed, structural gate PASS, conformance audit pending | requested gpt-6.2-astra/xhigh; effective not attested |
+| 1 | done: approved spec/plan, exact six-task manifest projection, stack report/private draft, independent conformance PASS | requested gpt-6.2-astra/xhigh; effective not attested |
 | 2 | pending; no build, gates or tests claimed | none dispatched |
 | 2.5 | not in private run list; recording and upload excluded | n/a |
 | 3 | closing not in private run list; no portal interaction or submission | n/a |
@@ -35,11 +35,11 @@ Lead/worker campaign request gpt-6.2-astra/xhigh. Effective session model and ef
 
 ## Next action
 
-Step 0 finished. Current Episode 3 has accepted design, separately approved spec, reviewed plan and structural Stage 4 handoff. Wait for the fresh Step 1 audit and explicit hub Step 2 release. Inventory-only preflight and current build-session capability checks follow in Step 2; no task started here.
+Step 0 finished. Current Episode 3 has accepted design, separately approved spec, reviewed plan and structural Stage 4 handoff. Independent Step 1 audit passed. Await explicit hub Step 2 release, then private inventory-only preflight, current stack/tollgate rows and prospective TDD only after those pass. No Step 2 action started.
 
 ## Open blockers
 
-No person action requested or outward capability needed. Step 0 conformance is accepted. Current Step 1 waits only for its independent conformance verdict; Step 2 is still not released.
+No person action requested or outward capability needed. Step 0 conformance is accepted. Step 1 conformance is accepted; Step 2 has not been released.
 
 ## Decisions
 
@@ -321,7 +321,7 @@ Started 2026-12-21T23:11:02Z, prior cumulative 2,117 seconds, 8,683 seconds rema
 - [x] Stage 1 ingest: canonical brief, kit, pack, owner scope and current local constraints confirmed in independent scoped ingestion return
 - [x] Stage 2: documented design alternatives and A–F approval before spec; separate independent written-spec approval now passed
 - [x] Stage 3 six-task local plan written only after exact spec signed off, complete prospective TDD and static self-review
-- [x] Stage 4 independent plan review before manifest; exact projection, private submission draft and appended existing stack requirements revalidated; independent conformance audit pending
+- [x] Stage 4 independent plan review before manifest; exact projection, private submission draft and appended existing stack requirements revalidated; independent corrected conformance audit PASS
 
 ### Architect Decisions
 
@@ -399,3 +399,9 @@ The actual first conformance report (patch SHA256 94179b0225f51480fa5236cfa7be8e
 - Fresh physically allowlisted ingest independently passed. Scoped kit ZIP d25e225f7ef7fd9e5185996b8f2e70a2eb9b68c9c8759c886b8defb8ecfd512a contains only the eight individually hashed Architect members copied verbatim from original 078fe521… kit; no map, other seat skill or past decisions. The clean worker's only project bundle is original accepted Step 0 transport SHA256 6f24cc6984c65ec25f1c05aee127310fa2c51504ce67b785ca268735b66b3aa8, main fd2522a96df6939789a42926bfa22b400fcfb50a, same corrected kickoff and exact approved brief, not live/current architecture repo. Its independently applied one-file receipt patch SHA256 b22d6d9f63ad17416bb3ad43a417ee45ac54e2df5a3e3fdc11115f4c8c72c065 reproduced a single local product, intended platform/deadline, finite approved main demo and no actual build/network scope. Original violation was real and archived; scoped replay demonstrates conclusions did not depend on map access.
 - Replay's actual independent question: Beyond the default one-click held case, should the clerk select read-only presets, edit a surviving amount in a bounded local control, or see only the default case with secondary cases verified off-screen? → The same approved A: read-only locally bundled Held/Fully resolved/Invalid preset selector, resets Pending and leaves first-click demo unchanged. No edits, file picker or live data; separate offline checks cover equal values/contradictions. Source: exact brief Must-have 2–3 and Demo money shot, private contract 7/13–14, and previously sourced original fixture approval at d4fd0aa6afef1a025211ab618228b0704843a607. Replay independently found the same design decision without being shown earlier question/answer. Its candidate bounded-edit alternative is unneeded and is not approved. No material design, scope or evidence change, so the approved spec, corrected plan and exact manifest remain frozen.
 - Snapshot refresh also replaces boot-only “none chosen” Goal with accepted Torn Stubs and correctly distinguishes observed architecture stack rows from still pending build-session re-probe. Current state: first conformance findings fixed, fresh re-audit pending; no public or Step 2 claim.
+
+### Episode 3 conformance and complete handoff
+
+Step 1 PASS. Audited exact clean main d6e109d5731e101cb661b05730bdfaaf1bbc71db. Fresh conformance patch SHA256 16de0ba412fa7fd1f0f1216a2c89453dd58ea371be55348568882358c0e1f0a5; this closing metadata commit does not change approved spec 23fc198cc103f2c266488817322faa4f3a8edbde7d591a78284e3829a34a9083, plan 795b3cd473226746f6fea9f432daa5db619715abe52fbcbedbd033bbfcfea42e, projected manifest 841d92e78f7b60bff953738f31cf55ec4787480ea840a3d17bda4e3e39a891a8, stack report or private submission draft. Exact unlaunched stock-derived Orchestrator kickoff SHA256 c744ea916a92f488a961b579d7217ce0e2be6e1283910673474ceea996a37921. No Gate concierge external action; only private inventory at Step 2 on separate hub release. First recheck current Node/npm/SDK/cache/lock (including retained sealed SDK lock source) and capabilities. Structural validation, prior genuine Step 0 SDK probes and actual Step 1 prerequisite probes are not product gate passes.
+
+Episode 3: 2026-12-21T23:11:02Z → 2026-12-21T23:38:54Z; 1672s active including all internal reviews, 3789s cumulative with earlier episodes; 7011s available under 10,800s cap. No excluded waits inside this episode. The genuine plan/design/authority deliberations are recorded above; there was one bounded A–F design correction and one bounded plan correction (three actual findings), and no written-spec correction. First audit deviations corrected in one round: exact belated lead-only Orchestrator skill read, and independent Architect intake replay physically restricted to eight exact role members plus the accepted Step 0 bundle. Topic of controls assigned, prior question/options/answer withheld; the worker independently reproduced the same consequential choice without altering frozen artifacts. No product, user, payments, wallet, network writes, recording, GitHub, deploy, live demo or submission. Clock pauses for handoff after closing commit.
