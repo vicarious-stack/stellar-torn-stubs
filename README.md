@@ -8,7 +8,7 @@ A door clerk holds three torn receipts. Several payments in the same Stellar tra
 
 ## How to run
 
-Needs Node.js 22.12 or later and npm. Works on Windows, macOS and Linux.
+Needs Node.js 22.12 or later and npm. Tested on Windows and Linux.
 
 ```sh
 npm ci
