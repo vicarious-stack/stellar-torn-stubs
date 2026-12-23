@@ -48,5 +48,5 @@ The owner authorized, for this repository: one new Testnet-only burner key funde
 | Fund it | Friendbot via the Stellar CLI | Done |
 | Send the three-payment booking | Stellar CLI `tx new payment`, `tx op add payment`, `tx sign`, `tx send` | Done. `6bbed66c53d862578aee5fe797d393ca58f4b7990a3e1ca46ea991208b128186`, ledger 6403131; re-checked by `npm run verify:testnet` |
 | Secret and personal-data scan of the full history | Pattern search over `git log --all -p` | Done. No keys, tokens or personal data; authors are placeholder `.invalid` addresses |
-| Publish the repository | GitHub CLI | Recorded in the next row once verified |
+| Publish the repository | GitHub CLI | Pending. Tests, CI and history scan passed; the visibility change waits for the owner, so anonymous access is not yet verified |
 | DoraHacks form and Submit | Owner | Not done; held by the owner |
