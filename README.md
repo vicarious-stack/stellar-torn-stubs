@@ -6,6 +6,8 @@ A door clerk holds three torn receipts. Several payments in the same Stellar tra
 
 **For:** box-office and door staff at small venues that sell a group booking as one transaction with one payment per seat. This is a hackathon demo; no venue has used it.
 
+[Watch the demo video](https://github.com/vicarious-stack/stellar-torn-stubs/releases/tag/demo-walkthrough) (2:00, captioned MP4).
+
 ## How to run
 
 Needs Node.js 22.12 or later and npm. Tested on Windows and Linux.

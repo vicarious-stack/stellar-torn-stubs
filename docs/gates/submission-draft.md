@@ -9,7 +9,7 @@ Ready to paste. The entrant signs in to DoraHacks, fills the form and presses Su
 | Event and track | Stellar Hacks: Full Orbit, open pool |
 | Repository | https://github.com/vicarious-stack/stellar-torn-stubs |
 | Stack | Stellar JavaScript SDK 17.4.0, Horizon Testnet, TypeScript, JavaScript, Node, one standalone HTML page |
-| Demo video | None (optional under the event rules) |
+| Demo video | [Captioned demo video](https://github.com/vicarious-stack/stellar-torn-stubs/releases/tag/demo-walkthrough) |
 | Live link | None; runs locally with `npm ci && npm start` |
 | Team | Solo entrant with AI assistance. Confirm profile details when filing. |
 
