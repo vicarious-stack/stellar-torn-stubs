@@ -1,0 +1,11 @@
+{
+  "network": "Stellar Testnet",
+  "account": "GACKK2HDENPA4VECXTQU3ZZ4XIAFV5SFBJNUFVH64S32M6FA2BXX2UVR",
+  "transactionHash": "6bbed66c53d862578aee5fe797d393ca58f4b7990a3e1ca46ea991208b128186",
+  "seats": ["Front row 1", "Balcony 7", "Stalls 12"],
+  "receipts": [
+    { "id": "A", "destination": "GACKK2HDENPA4VECXTQU3ZZ4XIAFV5SFBJNUFVH64S32M6FA2BXX2UVR", "asset": "native", "amount": "40" },
+    { "id": "B", "destination": "GACKK2HDENPA4VECXTQU3ZZ4XIAFV5SFBJNUFVH64S32M6FA2BXX2UVR", "asset": "native", "amount": "" },
+    { "id": "C", "destination": "GACKK2HDENPA4VECXTQU3ZZ4XIAFV5SFBJNUFVH64S32M6FA2BXX2UVR", "asset": "native", "amount": "" }
+  ]
+}

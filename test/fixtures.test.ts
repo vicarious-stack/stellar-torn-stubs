@@ -3,7 +3,6 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {xdr} from '@stellar/stellar-sdk';
 import {fixtureSnapshots} from '../src/fixture-source.ts';
-// node tools/offline.mjs <cache-dir> -> npm-ci-offline
 
 test('deterministic SDK snapshots and the chosen synthetic fee-only twin', () => {
   const snapshots = fixtureSnapshots();

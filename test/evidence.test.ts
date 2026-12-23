@@ -3,7 +3,6 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {Account,Asset,BASE_FEE,Operation,StrKey,TransactionBuilder,xdr} from '@stellar/stellar-sdk';
 import {checkSuccessResult,loadPresets,validateFixture} from '../src/evidence.ts';
-// node tools/offline.mjs <cache-dir> -> npm-ci-offline
 // fixtures/registry.json -> single {evidenceId, envelope, result, mapping}
 // fixtures/presets.json -> {held, resolved, invalid}
 

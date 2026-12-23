@@ -37,3 +37,16 @@ Tiers describe capability, not permission. B identifies a missing interface or a
 **Order:** no external action precedes or follows this inventory. The separate build seat may verify its local prerequisites and work on the six authorized local tasks. Keep public repository, chain proof, live hosting and all portal/media paths parked. No closing pass, Stage 4, user prompt or grant request.
 
 Evidence: [lock](../autopilot/2026-12-21-campaign-contract.md), [manifest](../superpowers/manifest.json), [brief](../idea-forge/2026-12-21-torn-stubs-brief.md), [design](../superpowers/specs/2026-12-21-torn-stubs-design.md), [supplied event snapshot](../resources/2026-12-16-stellar-hacks-full-orbit/event.md), [private draft](submission-draft.md), [runsheet](../guide/2026-12-21-stellar-hacks-full-orbit-runsheet.md). Source bundle head: `9dd8971c9edf8f2a250daa5a68aa27484c45bfcb`.
+
+## Public release pass · 2026-12-23
+
+The owner authorized, for this repository: one new Testnet-only burner key funded by Friendbot and used to send Testnet transactions; making the repository public after it passes tests and a secret scan; adding an MIT license. This section supersedes the "Declined" rows above for those three items only. Mainnet, real funds, KYC, DoraHacks sign-in, form filling and Submit remain not authorized.
+
+| Gate | Tool | Status |
+| --- | --- | --- |
+| Create the Testnet burner | Stellar CLI 30.0.1, OS secure store, alias `full-orbit-torn-stubs` | Done. `GACKK2HDENPA4VECXTQU3ZZ4XIAFV5SFBJNUFVH64S32M6FA2BXX2UVR` |
+| Fund it | Friendbot via the Stellar CLI | Done |
+| Send the three-payment booking | Stellar CLI `tx new payment`, `tx op add payment`, `tx sign`, `tx send` | Done. `6bbed66c53d862578aee5fe797d393ca58f4b7990a3e1ca46ea991208b128186`, ledger 6403131; re-checked by `npm run verify:testnet` |
+| Secret and personal-data scan of the full history | Pattern search over `git log --all -p` | Done. No keys, tokens or personal data; authors are placeholder `.invalid` addresses |
+| Publish the repository | GitHub CLI | Recorded in the next row once verified |
+| DoraHacks form and Submit | Owner | Not done; held by the owner |

@@ -47,3 +47,15 @@ test('no partial or vacuous clearance for contradiction or incomplete members', 
   assert.deepEqual(match(stubs,[payments[0],payments[1],payments[1]]),incomplete);
   assert.deepEqual(match(stubs.map((s,i) => i === 0 ? {...s,asset:''} : s),payments),incomplete);
 });
+test('group bookings from two to six receipts follow the same rule', () => {
+  for (const size of [2,4,6]) {
+    const ids = [...'ABCDEF'].slice(0,size);
+    const paid = ids.map((id,i) => ({id:'P'+(i+1),amount:String(i+1),destination:'d',asset:'native'}));
+    const torn = ids.map((id,i) => ({id,destination:'d',asset:'native',amount:i < size-2 ? String(i+1) : null}));
+    const result = match(torn,paid);
+    assert.equal(result.assignments.length,2);
+    assert.equal(result.clear.length,size-2);
+  }
+  const seven = [...'ABCDEFG'].map(id => ({id,destination:'d',asset:'native',amount:'1'}));
+  assert.equal(match(seven,seven).kind,'incomplete');
+});

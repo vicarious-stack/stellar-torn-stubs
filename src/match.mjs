@@ -18,14 +18,18 @@ function required(row) {
 function compareId(a,b) {
   return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
 }
-/** @param {Stub[]} stubs @param {Payment[]} payments
+/**
+ * Try every one-to-one assignment of receipts to payments (2 to 6 of each) and
+ * report as "clear" only the pairs that appear in all of them.
+ * @param {Stub[]} stubs @param {Payment[]} payments
  * @returns {{kind:'incomplete'|'contradictory'|'matched',assignments:Pair[][],clear:Pair[]}} */
 export function match(stubs,payments) {
-  if (!Array.isArray(stubs) || !Array.isArray(payments) || stubs.length !== 3 ||
-      payments.length !== 3 ||
+  if (!Array.isArray(stubs) || !Array.isArray(payments) || stubs.length < 2 ||
+      stubs.length > 6 || payments.length !== stubs.length ||
       !Array.from(stubs).every(s => required(s) && (s.amount === null || positiveInteger(s.amount))) ||
       !Array.from(payments).every(p => required(p) && positiveInteger(p.amount)) ||
-      new Set(stubs.map(s => s.id)).size !== 3 || new Set(payments.map(p => p.id)).size !== 3) {
+      new Set(stubs.map(s => s.id)).size !== stubs.length ||
+      new Set(payments.map(p => p.id)).size !== payments.length) {
     return {kind:'incomplete',assignments:[],clear:[]};
   }
   const rows = [...stubs].sort(compareId);

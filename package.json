@@ -1,1 +1,17 @@
-{"name":"stellar-queue-sdk-probe","version":"1.0.0","private":true,"type":"module","dependencies":{"@stellar/stellar-sdk":"17.4.0"}}
+{
+  "name": "stellar-torn-stubs",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "start": "node --experimental-strip-types scripts/serve.mjs",
+    "build": "node --experimental-strip-types scripts/build.mjs",
+    "test": "node --experimental-strip-types --test \"test/*.test.*\"",
+    "check": "tsc --noEmit && npm test",
+    "verify:testnet": "node --experimental-strip-types scripts/verify-testnet-proof.mjs"
+  },
+  "dependencies": { "@stellar/stellar-sdk": "17.4.0" },
+  "devDependencies": { "@types/node": "24.10.1", "typescript": "5.9.3" }
+}

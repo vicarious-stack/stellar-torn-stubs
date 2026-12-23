@@ -1,58 +1,79 @@
-<!-- readme-schema: R1-web-app v1 + event-overlay -->
 # Torn Stubs
 
-See which torn receipt still has one possible payment when the other seats can swap.
+When receipts lose their operation numbers, see which seats you can still be sure about.
 
-## Demo
+A door clerk holds three torn receipts. Several payments in the same Stellar transaction went to the same account, so destination and asset cannot tell them apart. Torn Stubs tries every one-to-one assignment of receipts to payments and clears only the pairs that are the same in **all** of them. Everything else stays on hold, with the competing assignments side by side.
 
-Open the standalone HTML, leave Held selected, and click **Check matches** once. A clears in the rehearsal, B and C stay on hold, and the two complete assignments show how their seats swap. All three presets are synthetic and read-only.
-
-## What it does
-
-A venue clerk in this rehearsal has torn receipts without legible operation numbers. Instead of guessing at a seat, Torn Stubs tries every complete assignment consistent with the visible receipt details. It highlights only receipt/payment pairs that agree across every assignment. This is not proof of payment or permission to enter.
-
-## Quickstart
-
-If you already have `dist/torn-stubs.html`, open it as a local file; it needs no server, SDK or internet. To assemble that file from this private checkout, follow **How to run** below.
-
-## Built at Stellar Hacks: Full Orbit
-
-A solo + AI private local rehearsal for the one Open pool. The work in this repository is the synthetic receipt matcher and offline interface. There is no deployed Stellar transaction or contract, public repo, registration, video, or submission attached to it.
-
-## How it works
-
-Node uses the pinned official SDK to read a known unsigned synthetic payment envelope and its separately supplied result. Both exact byte sequences must match one trusted record in the committed fixture registry. This is a local allowlist, not independent Stellar or venue evidence. Seat annotations are only in the fixture. The generated page computes the matches on click; it does not recite precomputed outcomes.
-
-## Tech stack
-
-Node v24.24.0 native strip mode, strict ESM TypeScript, `@stellar/stellar-sdk` 17.4.0 and Node's built-in test runner. No extra browser dependency or static compiler is needed. The presence of strict configuration is not a claim that a separate TypeScript typechecker was run.
-
-## Run locally
-
-| Input | Purpose |
-| --- | --- |
-| `P06_NPM_CACHE` | Path to the authorized, preseeded offline npm cache copied or supplied with this private build environment. Set it to your own corresponding local path; it is not a secret. |
-
-The lock file is committed. Install is explicitly cache-only, lifecycle scripts disabled and user/global npm configs excluded. If you don't have the cache, use the already-generated HTML rather than attempting a network install. No credential or Stellar account is needed.
+**For:** box-office and door staff at small venues that sell a group booking as one transaction with one payment per seat. This is a hackathon demo; no venue has used it.
 
 ## How to run
 
-From the repository root, with Node v24.24.0 and npm 11.21.3 available, define `P06_NPM_CACHE` as above, then run:
+Needs Node.js 22.12 or later and npm. Works on Windows, macOS and Linux.
 
 ```sh
-# node tools/offline.mjs <cache-dir> -> npm-ci-offline
-# node src/build.ts -> standalone HTML on stdout
-node tools/offline.mjs "${P06_NPM_CACHE:?Set P06_NPM_CACHE to the supplied offline cache directory}" &&
-  mkdir -p dist &&
-  node src/build.ts > dist/torn-stubs.html
+npm ci
+npm start
 ```
 
-Open `dist/torn-stubs.html` as a local file. Run `node --test test/*.test.*` after offline preparation to repeat the local checks. The generated-artifact event harness does not replace real browser QA. Optional manual check in an authorized existing browser: use the keyboard to check Held; read A's clearance and the side-by-side B/C swap; change to Fully resolved and Invalid, verify Pending resets and then check both; finally switch back to Held and check Pending again. No browser install or server is required.
+Open http://127.0.0.1:4173. No secrets and no required environment variables (`PORT` changes the port).
 
-## Roadmap
+1. Click **Check matches**. The page reads the project booking from Stellar Testnet. Receipt A still shows `40`, so it clears (Front row 1). B and C stay on hold, with two possible assignments.
+2. Type `25` into receipt B and check again. All three clear.
+3. Choose an **Offline synthetic** option to see the same rule without a network, including a swapped transaction result that holds everything.
 
-No collection of live receipt data, actual venue validation, payment proof, or real entry is planned in this private build. A real workflow would first need independent confirmation that the candidate set is complete.
+You can also paste any other Testnet transaction hash that has 2 to 6 payment operations.
+
+`npm run build` writes `dist/torn-stubs.html`, a single file that also works when opened directly from disk.
+
+## Stellar Testnet proof
+
+One transaction signed by the project's own Testnet burner, carrying three payment operations:
+
+| Item | Value |
+| --- | --- |
+| Transaction | [`6bbed66c53d862578aee5fe797d393ca58f4b7990a3e1ca46ea991208b128186`](https://stellar.expert/explorer/testnet/tx/6bbed66c53d862578aee5fe797d393ca58f4b7990a3e1ca46ea991208b128186) |
+| Account | [`GACKK2HDENPA4VECXTQU3ZZ4XIAFV5SFBJNUFVH64S32M6FA2BXX2UVR`](https://stellar.expert/explorer/testnet/account/GACKK2HDENPA4VECXTQU3ZZ4XIAFV5SFBJNUFVH64S32M6FA2BXX2UVR) |
+| Ledger | 6403131 |
+| Operations | 40, 25 and 30 XLM |
+
+```sh
+npm run verify:testnet
+```
+
+The command reads the transaction from Horizon Testnet, recomputes its hash from the envelope, verifies the burner's signature and the three successful results, then runs the same matcher the page uses and checks that only receipt A clears. `npm run verify:testnet -- --offline` checks the committed record in [`testnet/evidence.json`](testnet/evidence.json) without a network. Testnet is reset from time to time; after a reset the live check fails and the offline one still works.
+
+## How it works
+
+| File | What it does |
+| --- | --- |
+| [`src/match.mjs`](src/match.mjs) | Enumerates complete assignments and keeps the pairs common to all of them. Amounts are integer stroops. |
+| [`src/horizon.mjs`](src/horizon.mjs) | Turns a Horizon Testnet transaction into payments. Refuses failed transactions and non-payment operations. |
+| [`src/controller.js`](src/controller.js) | The page. |
+| [`src/evidence.ts`](src/evidence.ts) | Offline presets: decodes unsigned XDR with the Stellar JavaScript SDK and accepts only the exact known envelope and result pair. |
+| [`src/build.ts`](src/build.ts) | Inlines all of the above into one HTML file whose Content Security Policy allows connections to Horizon Testnet only. |
+
+Stack: `@stellar/stellar-sdk` 17.4.0, strict TypeScript and plain JavaScript, Node's built-in test runner. The page itself has no dependencies.
+
+```sh
+npm run check
+```
+
+runs the type check and the tests. The page tests execute the exact shipped script against a small stand-in DOM and a fake Horizon.
+
+## What is demo data, simulated or unfinished
+
+- **Seat names and receipts are demo data.** Nothing about seats is on chain. The page assigns the venue's seat list to operation positions ([`testnet/order.json`](testnet/order.json)); receipt amounts are what the clerk types.
+- **The demo booking is a self-payment.** One burner account plays both buyer and venue. Testnet XLM has no value.
+- **A match is not proof of payment, identity or permission to enter.** The rule also assumes the loaded transaction holds every candidate payment.
+- For any other transaction, receipts start blank and seats are named by operation number.
+- The offline presets are synthetic unsigned XDR that was never submitted to a network.
+- Memos and muxed account IDs are ignored. There is no receipt scanning, ticket issuing, venue integration or mainnet support.
+- Screen-reader use has not been tested.
+
+## Build record
+
+Built during Stellar Hacks: Full Orbit by a solo entrant with AI assistance. `docs/` holds the planning and gate records; the older ones describe the first stage, which was private and offline only.
 
 ## License
 
-Private source; no public license or permission to redistribute is granted here. Third-party dependencies retain their own licenses.
+[MIT](LICENSE)
